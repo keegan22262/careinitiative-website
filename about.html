@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — CARE Initiative</title>
+  <meta name="description" content="Learn about CARE Initiative — a youth-led, community-based organisation transforming lives in Migori County, Kenya." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --green: #457534; --green-dk: #2f5223; --green-xl: #1a3a14;
+  --orange: #F58F1F; --orange-dk: #d97706;
+  --black: #363636; --grey: #7D8285; --cream: #FAFAF7; --white: #ffffff;
+}
+body { font-family: 'Open Sans', sans-serif; color: var(--black); line-height: 1.7; font-size: 16px; overflow-x: hidden; }
+h1,h2,h3,h4 { font-family: 'Poppins', sans-serif; line-height: 1.2; font-weight: 800; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+.btn { display: inline-block; padding: 16px 36px; border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; transition: all 0.25s ease; cursor: pointer; border: none; }
+.btn-orange { background: var(--orange); color: #fff; }
+.btn-orange:hover { background: var(--orange-dk); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,143,31,0.35); }
+.btn-white { background: #fff; color: var(--black); }
+.btn-outline { background: transparent; border: 2px solid currentColor; }
+
+.topbar { background: var(--black); color: #fff; padding: 10px 0; font-size: 13px; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.topbar-left span { margin-right: 20px; }
+.topbar-left i { color: var(--orange); margin-right: 6px; }
+.topbar-right a { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.1); margin-left: 6px; font-size: 12px; }
+.topbar-right a:hover { background: var(--orange); }
+
+.site-header { background: #fff; padding: 18px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 200; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; position: relative; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 22px; color: var(--green); }
+.logo i { color: var(--orange); font-size: 26px; }
+.main-nav ul { display: flex; gap: 32px; }
+.main-nav a { font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 15px; color: var(--black); position: relative; }
+.main-nav a:hover, .main-nav a.active { color: var(--green); }
+.mobile-toggle { display: none; font-size: 24px; color: var(--black); background: none; border: none; cursor: pointer; }
+
+/* HERO */
+.about-hero { background: var(--black); min-height: 70vh; display: flex; align-items: center; position: relative; overflow: hidden; padding: 100px 0; }
+.about-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(120deg, rgba(69,117,52,0.5), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1600&q=80') center/cover; }
+.about-hero-inner { position: relative; z-index: 2; max-width: 780px; }
+.about-hero .eyebrow { color: var(--orange); font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; font-size: 13px; margin-bottom: 20px; display: block; }
+.about-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(40px, 6vw, 68px); color: #fff; font-weight: 800; line-height: 1.15; }
+.about-hero h1 em { font-style: italic; color: var(--orange); }
+
+/* WHO WE ARE */
+.who { padding: 110px 0; background: var(--cream); }
+.who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+.who-text .eyebrow { color: var(--orange); font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; font-size: 13px; margin-bottom: 16px; display: block; }
+.who-text h2 { font-size: clamp(30px, 4vw, 46px); margin-bottom: 22px; }
+.who-text h2 span { color: var(--green); }
+.who-text p { color: var(--grey); margin-bottom: 18px; font-size: 15.5px; line-height: 1.85; }
+.who-image { position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.15); }
+.who-image img { width: 100%; height: 460px; object-fit: cover; }
+.who-image-badge { position: absolute; bottom: -1px; right: -1px; background: var(--orange); color: #fff; padding: 22px 28px; border-radius: 16px 0 0 0; font-family: 'Poppins', sans-serif; }
+.who-image-badge .num { font-weight: 900; font-size: 32px; display: block; line-height: 1; }
+.who-image-badge .lbl { font-size: 12px; opacity: 0.9; }
+
+/* 3-PANEL STRIP */
+.strip { display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.strip-photo img { width: 100%; height: 340px; object-fit: cover; }
+.strip-icon { background: var(--green); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 40px 30px; }
+.strip-icon i { font-size: 42px; color: var(--orange); margin-bottom: 18px; }
+.strip-icon h3 { font-size: 20px; margin-bottom: 10px; }
+.strip-icon p { font-size: 14px; opacity: 0.85; }
+
+/* VISION/MISSION ANGULAR */
+.vm { background: var(--green-xl); padding: 110px 0; position: relative; overflow: hidden; }
+.vm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 2; }
+.vm-text .eyebrow { color: var(--orange); font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; font-size: 13px; margin-bottom: 16px; display: block; }
+.vm-text h2 { color: #fff; font-size: clamp(28px, 4vw, 42px); margin-bottom: 20px; }
+.vm-text p { color: rgba(255,255,255,0.75); margin-bottom: 18px; font-size: 15.5px; line-height: 1.85; }
+.vm-card { background: var(--orange); border-radius: 16px; padding: 40px; box-shadow: 0 24px 50px rgba(0,0,0,0.3); }
+.vm-card h3 { color: #fff; font-size: 22px; margin-bottom: 14px; }
+.vm-card p { color: rgba(255,255,255,0.9); font-size: 15px; line-height: 1.8; }
+
+/* HOLISTIC APPROACH PILLARS */
+.pillars { background: var(--white); }
+.pillar { display: grid; grid-template-columns: 100px 1fr; gap: 30px; padding: 50px 24px; max-width: 1200px; margin: 0 auto; align-items: center; border-bottom: 1px solid #eee; }
+.pillar-num { font-family: 'Playfair Display', serif; font-size: 64px; font-weight: 800; opacity: 0.15; }
+.pillar h3 { font-size: 22px; margin-bottom: 8px; }
+.pillar p { color: var(--grey); font-size: 14.5px; max-width: 700px; }
+.pillar-green { background: var(--cream); }
+.pillar-green .pillar-num { color: var(--green); }
+.pillar-orange .pillar-num { color: var(--orange); }
+
+/* GALLERY MOSAIC */
+.gallery { background: var(--black); padding: 100px 0; }
+.gallery-head { text-align: center; margin-bottom: 50px; }
+.gallery-head .eyebrow { color: var(--orange); font-family: 'Poppins', sans-serif; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; font-size: 13px; display: block; margin-bottom: 12px; }
+.gallery-head h2 { color: #fff; font-size: clamp(28px, 4vw, 40px); }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 180px; gap: 8px; }
+.gallery-grid img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
+.g-tall { grid-row: span 2; }
+
+/* MAP + CONTACT */
+.map-contact { display: grid; grid-template-columns: 1fr 1fr; }
+.map-contact iframe { width: 100%; height: 100%; min-height: 460px; border: 0; }
+.contact-panel { background: var(--green-xl); color: #fff; padding: 70px 50px; display: flex; flex-direction: column; justify-content: center; }
+.contact-panel h3 { font-size: 28px; margin-bottom: 24px; }
+.contact-row { display: flex; gap: 16px; margin-bottom: 22px; align-items: flex-start; }
+.contact-row i { color: var(--orange); font-size: 18px; margin-top: 4px; }
+.contact-row strong { display: block; margin-bottom: 2px; }
+.contact-row span { color: rgba(255,255,255,0.7); font-size: 14.5px; }
+
+/* CTA */
+.about-cta { padding: 100px 0; background: var(--orange); text-align: center; }
+.about-cta h2 { font-size: clamp(28px, 4vw, 44px); color: #fff; margin-bottom: 16px; }
+.about-cta p { color: rgba(255,255,255,0.9); max-width: 560px; margin: 0 auto 36px; }
+
+.site-footer { background: var(--black); color: #b0b0b0; padding: 80px 0 0; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 50px; }
+.footer-logo { display: flex; align-items: center; gap: 10px; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 22px; color: #fff; margin-bottom: 18px; }
+.footer-logo i { color: var(--orange); }
+.site-footer p { font-size: 14px; line-height: 1.85; }
+.site-footer h4 { color: #fff; font-size: 17px; margin-bottom: 22px; position: relative; padding-bottom: 12px; }
+.site-footer h4::after { content: ''; position: absolute; bottom: 0; left: 0; width: 36px; height: 2px; background: var(--orange); }
+.site-footer ul li { margin-bottom: 10px; font-size: 14px; }
+.site-footer ul li a:hover { color: var(--orange); }
+.footer-contact li { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 14px; }
+.footer-contact i { color: var(--orange); margin-top: 3px; }
+.footer-social { display: flex; gap: 8px; margin-top: 18px; }
+.footer-social a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.footer-social a:hover { background: var(--orange); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding: 22px 0; text-align: center; font-size: 13px; }
+
+@media (max-width: 1024px) {
+  .who-grid, .vm-grid { grid-template-columns: 1fr; }
+  .strip { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .map-contact { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .main-nav { display: none; }
+  .mobile-toggle { display: block; }
+  .pillar { grid-template-columns: 1fr; text-align: center; }
+  .footer-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <span><i class="fas fa-phone"></i> +254 746 571 236</span>
+      <span><i class="fas fa-envelope"></i> careinitiative13@gmail.com</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="get-involved.html" class="btn btn-orange">Donate Now</a>
+    <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="about-hero">
+  <div class="container about-hero-inner">
+    <span class="eyebrow">Who We Are</span>
+    <h1>Your help can empower us to <em>transform</em> the community.</h1>
+  </div>
+</section>
+
+<section class="who">
+  <div class="container who-grid">
+    <div class="who-text">
+      <span class="eyebrow">Our Story</span>
+      <h2>Restoring Hope Where <span>It's Needed Most.</span></h2>
+      <p>The CARE Initiative was founded by young people in Migori County who refused to wait for change — they decided to build it themselves. We saw children without protection, families without support, and a generation of youth without a clear path forward, and we chose to act.</p>
+      <p>Today we are a youth-led, community-based organisation delivering humanitarian assistance, child protection, mental health support, and youth empowerment programs across Migori County — rooted in the belief that every vulnerable person deserves access to support and opportunity.</p>
+      <a href="get-involved.html" class="btn btn-orange">Join Our Mission</a>
+    </div>
+    <div class="who-image">
+      <img src="assets/images/care-initiative-image-1.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80'" alt="CARE Initiative community work">
+      <div class="who-image-badge"><span class="num">5</span><span class="lbl">Focus Areas</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-photo"><img src="assets/images/care-initiative-image-2.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=600&q=80'" alt="CARE Initiative beneficiaries"></div>
+  <div class="strip-icon">
+    <i class="fas fa-seedling"></i>
+    <h3>Community-Led</h3>
+    <p>Every program is shaped by the people it serves — not imposed from outside.</p>
+  </div>
+  <div class="strip-photo"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=80" alt="Community gathering"></div>
+</div>
+
+<section class="vm">
+  <div class="container vm-grid">
+    <div class="vm-text">
+      <span class="eyebrow">Vision &amp; Mission</span>
+      <h2>What Drives <span style="color:var(--orange)">Everything We Do.</span></h2>
+      <p><strong style="color:#fff">Our Vision:</strong> A compassionate and resilient community where every child is protected, every young person is empowered, and every vulnerable individual has access to support and opportunity.</p>
+      <p><strong style="color:#fff">Our Mission:</strong> To transform lives by delivering humanitarian assistance, strengthening child protection systems, promoting mental health and psychosocial well-being, and empowering youth to build sustainable and independent futures.</p>
+    </div>
+    <div class="vm-card">
+      <h3><i class="fas fa-quote-left"></i> Our Commitment</h3>
+      <p>We work where the need is greatest, led by the people who live it. Every shilling, every hour, every program is accountable to the community of Migori County — and to the partners who walk with us.</p>
+    </div>
+  </div>
+</section>
+
+<div class="pillars">
+  <div class="pillar pillar-green">
+    <div class="pillar-num">01</div>
+    <div><h3>Humanitarian Assistance</h3><p>Direct support for families facing crisis — food, basic needs, and emergency relief for the most vulnerable households in Migori County.</p></div>
+  </div>
+  <div class="pillar">
+    <div class="pillar-num" style="color:var(--black)">02</div>
+    <div><h3>Child Protection &amp; Orphan Support</h3><p>Safeguarding children from harm and providing holistic, dignified support for orphans and vulnerable children.</p></div>
+  </div>
+  <div class="pillar pillar-orange">
+    <div class="pillar-num">03</div>
+    <div><h3>Mental Health &amp; Psychosocial Support</h3><p>Counselling, peer support, and trauma-informed care to strengthen the mental wellness of individuals and families.</p></div>
+  </div>
+  <div class="pillar pillar-green">
+    <div class="pillar-num">04</div>
+    <div><h3>Youth Empowerment</h3><p>Skills training, mentorship, and leadership development that equips young people to build sustainable, independent futures.</p></div>
+  </div>
+  <div class="pillar">
+    <div class="pillar-num" style="color:var(--black)">05</div>
+    <div><h3>Environmental Protection</h3><p>Community-led environmental stewardship, from tree planting to climate awareness in local schools.</p></div>
+  </div>
+</div>
+
+<section class="gallery">
+  <div class="container">
+    <div class="gallery-head">
+      <span class="eyebrow">In The Field</span>
+      <h2>Moments From Our Work.</h2>
+    </div>
+    <div class="gallery-grid">
+      <img class="g-tall" src="assets/images/care-initiative-image-1.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80'" alt="">
+      <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=500&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1497375638960-ca368c7231e4?w=500&q=80" alt="">
+      <img class="g-tall" src="assets/images/care-initiative-image-2.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=500&q=80'" alt="">
+      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="map-contact">
+  <iframe src="https://www.google.com/maps?q=Migori%20County%2C%20Kenya&output=embed" allowfullscreen loading="lazy"></iframe>
+  <div class="contact-panel">
+    <h3>Find Us</h3>
+    <div class="contact-row"><i class="fas fa-map-marker-alt"></i><div><strong>Location</strong><span>Migori County, Kenya</span></div></div>
+    <div class="contact-row"><i class="fas fa-phone"></i><div><strong>Phone</strong><span>+254 746 571 236</span></div></div>
+    <div class="contact-row"><i class="fas fa-envelope"></i><div><strong>Email</strong><span>careinitiative13@gmail.com</span></div></div>
+    <a href="contact.html" class="btn btn-orange" style="margin-top:10px;width:fit-content;">Contact Us</a>
+  </div>
+</div>
+
+<section class="about-cta">
+  <div class="container">
+    <h2>Walk With Us. Be Part of the Story.</h2>
+    <p>Every life transformed in Migori County starts with someone who decided to act. Join us today.</p>
+    <a href="get-involved.html" class="btn btn-white" style="color:var(--black)">Get Involved</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</div>
+        <p>Changing Lives, Restoring Hope, We Care — a youth-led, community-based organisation transforming lives in Migori County, Kenya.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-tiktok"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Our Programs</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Focus Areas</h4>
+        <ul>
+          <li><a href="programs.html">Humanitarian Assistance</a></li>
+          <li><a href="programs.html">Child Protection</a></li>
+          <li><a href="programs.html">Mental Health Support</a></li>
+          <li><a href="programs.html">Youth Empowerment</a></li>
+          <li><a href="programs.html">Environmental Protection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Migori County, Kenya</li>
+          <li><i class="fas fa-phone"></i> +254 746 571 236</li>
+          <li><i class="fas fa-envelope"></i> careinitiative13@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 CARE Initiative. All rights reserved. | Built with 💚 for Migori</div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

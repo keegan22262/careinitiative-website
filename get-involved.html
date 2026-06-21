@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Involved — CARE Initiative</title>
+  <meta name="description" content="Donate, volunteer, partner, or spread the word. Join the CARE Initiative movement transforming lives in Migori County, Kenya." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+
+<style>
+/* ============================================================
+   CARE INITIATIVE — GET INVOLVED PAGE
+   Activist poster energy — bold, kinetic, high-contrast
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --green:      #457534;
+  --green-dk:   #2f5223;
+  --green-xl:   #1a3a14;
+  --orange:     #F58F1F;
+  --orange-dk:  #d97706;
+  --black:      #363636;
+  --grey:       #7D8285;
+  --cream:      #FAFAF7;
+  --white:      #ffffff;
+}
+
+body { font-family: 'Open Sans', sans-serif; color: var(--black); line-height: 1.7; font-size: 16px; overflow-x: hidden; }
+h1,h2,h3,h4 { font-family: 'Poppins', sans-serif; line-height: 1.15; font-weight: 900; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* ── BUTTONS ── */
+.btn { display: inline-block; padding: 16px 38px; border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; transition: all 0.25s ease; cursor: pointer; border: none; }
+.btn-orange { background: var(--orange); color: #fff; }
+.btn-orange:hover { background: var(--orange-dk); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,143,31,0.35); }
+.btn-green { background: var(--green); color: #fff; }
+.btn-green:hover { background: var(--green-dk); transform: translateY(-2px); }
+.btn-black { background: var(--black); color: #fff; }
+.btn-black:hover { background: #222; transform: translateY(-2px); }
+.btn-white { background: #fff; color: var(--black); }
+.btn-white:hover { background: var(--cream); }
+.btn-outline { background: transparent; border: 2px solid currentColor; }
+
+/* ── TOP BAR ── */
+.topbar { background: var(--black); color: #fff; padding: 10px 0; font-size: 13px; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.topbar-left span { margin-right: 20px; }
+.topbar-left i { color: var(--orange); margin-right: 6px; }
+.topbar-right a { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.1); margin-left: 6px; transition: background 0.2s; font-size: 12px; }
+.topbar-right a:hover { background: var(--orange); }
+
+/* ── HEADER ── */
+.site-header { background: #fff; padding: 18px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 200; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 22px; color: var(--green); }
+.logo i { color: var(--orange); font-size: 26px; }
+.main-nav ul { display: flex; gap: 32px; }
+.main-nav a { font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 15px; color: var(--black); transition: color 0.2s; position: relative; }
+.main-nav a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--orange); transition: width 0.3s; }
+.main-nav a:hover::after, .main-nav a.active::after { width: 100%; }
+.main-nav a:hover, .main-nav a.active { color: var(--green); }
+.mobile-toggle { display: none; font-size: 24px; color: var(--black); background: none; border: none; cursor: pointer; }
+
+/* ══ KINETIC HERO ══ */
+.gi-hero {
+  background: var(--black);
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 0;
+}
+.gi-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 55%;
+  height: 100%;
+  background: var(--orange);
+  clip-path: polygon(18% 0%, 100% 0%, 100% 100%, 0% 100%);
+  z-index: 0;
+}
+/* Big background word */
+.gi-hero-word {
+  position: absolute;
+  bottom: -20px;
+  left: -10px;
+  font-family: 'Bebas Neue', 'Poppins', sans-serif;
+  font-size: clamp(120px, 20vw, 260px);
+  font-weight: 900;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  z-index: 1;
+  letter-spacing: -4px;
+  user-select: none;
+  pointer-events: none;
+}
+.gi-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.gi-hero-text {}
+.gi-hero-text .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.gi-hero-text .eyebrow span { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); }
+.gi-hero-text .eyebrow::before { content: ''; width: 40px; height: 2px; background: var(--orange); display: block; }
+.gi-hero-text h1 { font-size: clamp(48px, 8vw, 88px); color: #fff; margin-bottom: 28px; line-height: 1.0; }
+.gi-hero-text h1 .line-orange { color: var(--orange); display: block; }
+.gi-hero-text h1 .line-white { color: #fff; display: block; }
+.gi-hero-text p { color: rgba(255,255,255,0.75); font-size: 16.5px; max-width: 460px; margin-bottom: 40px; line-height: 1.8; }
+.gi-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.gi-hero-image { position: relative; }
+.gi-hero-image img { border-radius: 12px; height: 520px; width: 100%; object-fit: cover; filter: brightness(0.88); }
+.gi-hero-image-badge { position: absolute; bottom: 30px; left: -24px; background: var(--green); color: #fff; padding: 22px 26px; border-radius: 14px; box-shadow: 0 16px 36px rgba(0,0,0,0.3); }
+.gi-hero-image-badge .num { font-family: 'Poppins', sans-serif; font-weight: 900; font-size: 40px; line-height: 1; display: block; }
+.gi-hero-image-badge .lbl { font-size: 12px; font-weight: 600; letter-spacing: 0.5px; opacity: 0.85; display: block; margin-top: 4px; }
+.gi-hero-breadcrumb { position: absolute; bottom: 24px; left: 24px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: rgba(255,255,255,0.4); z-index: 3; }
+.gi-hero-breadcrumb a { color: rgba(255,255,255,0.6); transition: color 0.2s; }
+.gi-hero-breadcrumb a:hover { color: var(--orange); }
+.gi-hero-breadcrumb i { font-size: 9px; }
+
+/* ══ WAYS TO HELP — KINETIC GRID ══ */
+.ways { padding: 0; background: var(--cream); }
+.ways-head { padding: 90px 0 60px; text-align: center; }
+.ways-head .eyebrow { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.ways-head .eyebrow span { font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--orange); }
+.ways-head .eyebrow::before { content: ''; width: 36px; height: 2px; background: var(--orange); display: block; }
+.ways-head h2 { font-size: clamp(30px, 5vw, 52px); }
+.ways-head h2 span { color: var(--green); }
+.ways-tiles { display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.way-tile { padding: 70px 50px; position: relative; overflow: hidden; min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; }
+.way-tile::before { content: ''; position: absolute; inset: 0; transition: opacity 0.4s; }
+.way-tile-donate { background: var(--orange); }
+.way-tile-volunteer { background: var(--green); }
+.way-tile-partner { background: var(--black); }
+.way-tile-spread { background: var(--green-dk); }
+.way-tile-num { position: absolute; top: 30px; right: 30px; font-family: 'Bebas Neue', 'Poppins', sans-serif; font-size: clamp(60px, 8vw, 100px); font-weight: 900; color: rgba(255,255,255,0.08); line-height: 1; user-select: none; }
+.way-tile-icon { width: 60px; height: 60px; border-radius: 50%; background: rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center; font-size: 26px; color: #fff; margin-bottom: 22px; position: relative; z-index: 1; transition: background 0.3s, transform 0.3s; }
+.way-tile:hover .way-tile-icon { background: rgba(255,255,255,0.25); transform: scale(1.1); }
+.way-tile h3 { font-size: 26px; color: #fff; margin-bottom: 14px; position: relative; z-index: 1; }
+.way-tile p { font-size: 14.5px; color: rgba(255,255,255,0.78); line-height: 1.8; margin-bottom: 28px; position: relative; z-index: 1; }
+.way-tile .tile-btn { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.15); color: #fff; padding: 12px 24px; border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 13px; transition: background 0.25s; position: relative; z-index: 1; letter-spacing: 0.5px; }
+.way-tile .tile-btn:hover { background: rgba(255,255,255,0.25); }
+.way-tile .tile-btn i { transition: transform 0.2s; }
+.way-tile .tile-btn:hover i { transform: translateX(4px); }
+
+/* ══ DONATE SECTION ══ */
+.donate-section { padding: 110px 0; background: var(--white); }
+.donate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.donate-text .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.donate-text .eyebrow span { font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--orange); }
+.donate-text .eyebrow::before { content: ''; width: 36px; height: 2px; background: var(--orange); display: block; }
+.donate-text h2 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 18px; }
+.donate-text h2 span { color: var(--orange); }
+.donate-text p { color: var(--grey); font-size: 15.5px; line-height: 1.85; margin-bottom: 16px; }
+.donate-amounts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 32px 0 36px; }
+.amount-card { border: 2px solid #e8e8e4; border-radius: 12px; padding: 20px 22px; cursor: pointer; transition: all 0.25s; text-align: center; }
+.amount-card:hover, .amount-card.featured { border-color: var(--orange); background: rgba(245,143,31,0.05); }
+.amount-card .ksh { font-family: 'Poppins', sans-serif; font-weight: 900; font-size: 24px; color: var(--orange); display: block; }
+.amount-card .impact { font-size: 12px; color: var(--grey); margin-top: 4px; }
+.donate-form { background: var(--cream); border-radius: 20px; padding: 50px 44px; }
+.donate-form h3 { font-size: 22px; margin-bottom: 28px; color: var(--black); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 13px; color: var(--black); margin-bottom: 8px; }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 2px solid #e8e8e4;
+  border-radius: 10px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  color: var(--black);
+  background: #fff;
+  transition: border-color 0.25s;
+  outline: none;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--orange); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-submit { width: 100%; padding: 16px; background: var(--orange); color: #fff; border: none; border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 16px; cursor: pointer; transition: all 0.25s; }
+.form-submit:hover { background: var(--orange-dk); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,143,31,0.35); }
+.form-note { font-size: 12px; color: var(--grey); margin-top: 14px; text-align: center; }
+.form-note i { color: var(--green); margin-right: 5px; }
+
+/* ══ VOLUNTEER SECTION ══ */
+.volunteer { padding: 110px 0; background: var(--green-xl); position: relative; overflow: hidden; }
+.volunteer::before { content: ''; position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1600&q=80') center/cover no-repeat; opacity: 0.08; }
+.vol-inner { position: relative; z-index: 2; }
+.vol-head { text-align: center; margin-bottom: 60px; }
+.vol-head .eyebrow { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.vol-head .eyebrow span { font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--orange); }
+.vol-head .eyebrow::before { content: ''; width: 36px; height: 2px; background: var(--orange); display: block; }
+.vol-head h2 { font-size: clamp(28px, 4vw, 46px); color: #fff; }
+.vol-head h2 em { font-style: normal; color: var(--orange); }
+.vol-head p { color: rgba(255,255,255,0.7); margin-top: 16px; font-size: 16px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.vol-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 60px; }
+.vol-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 36px 28px; transition: background 0.3s, transform 0.25s; }
+.vol-card:hover { background: rgba(255,255,255,0.12); transform: translateY(-6px); }
+.vol-card-icon { width: 54px; height: 54px; border-radius: 12px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-size: 22px; color: #fff; margin-bottom: 20px; }
+.vol-card h3 { font-size: 18px; color: #fff; margin-bottom: 10px; }
+.vol-card p { font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.8; }
+.vol-cta { text-align: center; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; padding: 50px 40px; }
+.vol-cta h3 { font-size: 26px; color: #fff; margin-bottom: 12px; }
+.vol-cta p { color: rgba(255,255,255,0.7); margin-bottom: 28px; font-size: 15px; }
+.vol-cta-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+/* ══ SPREAD THE WORD ══ */
+.spread { padding: 110px 0; background: var(--cream); }
+.spread-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.spread-text .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.spread-text .eyebrow span { font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--orange); }
+.spread-text .eyebrow::before { content: ''; width: 36px; height: 2px; background: var(--orange); display: block; }
+.spread-text h2 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 18px; }
+.spread-text h2 span { color: var(--green); }
+.spread-text p { color: var(--grey); font-size: 15.5px; line-height: 1.85; margin-bottom: 28px; }
+.social-share-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.social-share-btn { display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 12px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 14px; transition: transform 0.25s, box-shadow 0.25s; color: #fff; }
+.social-share-btn:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,0.15); }
+.social-share-btn i { font-size: 20px; }
+.social-fb { background: #1877F2; }
+.social-tw { background: #1DA1F2; }
+.social-ig { background: linear-gradient(135deg, #833AB4, #FD1D1D, #F77737); }
+.social-tk { background: #010101; }
+.social-wa { background: #25D366; }
+.social-li { background: #0A66C2; }
+.spread-image { position: relative; }
+.spread-image img { border-radius: 16px; height: 460px; width: 100%; object-fit: cover; }
+.spread-image-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(69,117,52,0.7), transparent); border-radius: 16px; display: flex; align-items: flex-end; padding: 36px; }
+.spread-image-overlay p { color: #fff; font-size: 18px; font-weight: 600; font-family: 'Poppins', sans-serif; }
+
+/* ══ IMPACT NUMBERS BAND ══ */
+.impact-band { padding: 70px 0; background: var(--orange); }
+.impact-band-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+.impact-num { font-family: 'Poppins', sans-serif; font-weight: 900; font-size: 52px; color: #fff; line-height: 1; }
+.impact-lbl { font-family: 'Poppins', sans-serif; font-size: 14px; color: rgba(255,255,255,0.85); margin-top: 8px; }
+
+/* ══ FINAL CTA HERO ══ */
+.final-cta {
+  padding: 120px 0;
+  background: var(--black);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+.final-cta::before {
+  content: 'CARE';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Bebas Neue', 'Poppins', sans-serif;
+  font-size: clamp(120px, 25vw, 320px);
+  font-weight: 900;
+  color: rgba(255,255,255,0.025);
+  line-height: 1;
+  letter-spacing: -6px;
+  pointer-events: none;
+}
+.final-cta-inner { position: relative; z-index: 2; }
+.final-cta .eyebrow { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.final-cta .eyebrow span { font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--orange); }
+.final-cta .eyebrow::before { content: ''; width: 36px; height: 2px; background: var(--orange); display: block; }
+.final-cta h2 { font-size: clamp(34px, 6vw, 72px); color: #fff; margin-bottom: 16px; }
+.final-cta h2 span { color: var(--orange); }
+.final-cta p { color: rgba(255,255,255,0.65); font-size: 17px; max-width: 560px; margin: 0 auto 44px; }
+.final-cta-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+/* ── FOOTER ── */
+.site-footer { background: var(--black); color: #b0b0b0; padding: 80px 0 0; border-top: 1px solid rgba(255,255,255,0.05); }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 50px; }
+.footer-logo { display: flex; align-items: center; gap: 10px; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 22px; color: #fff; margin-bottom: 18px; }
+.footer-logo i { color: var(--orange); }
+.site-footer p { font-size: 14px; line-height: 1.85; }
+.site-footer h4 { color: #fff; font-size: 17px; margin-bottom: 22px; position: relative; padding-bottom: 12px; }
+.site-footer h4::after { content: ''; position: absolute; bottom: 0; left: 0; width: 36px; height: 2px; background: var(--orange); }
+.site-footer ul li { margin-bottom: 10px; font-size: 14px; }
+.site-footer ul li a { transition: color 0.2s, padding-left 0.2s; }
+.site-footer ul li a:hover { color: var(--orange); padding-left: 5px; }
+.footer-contact li { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 14px; }
+.footer-contact i { color: var(--orange); margin-top: 3px; }
+.footer-social { display: flex; gap: 8px; margin-top: 18px; }
+.footer-social a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; transition: background 0.2s; }
+.footer-social a:hover { background: var(--orange); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding: 22px 0; text-align: center; font-size: 13px; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .gi-hero-inner { grid-template-columns: 1fr; }
+  .gi-hero-image { display: none; }
+  .ways-tiles { grid-template-columns: 1fr 1fr; }
+  .donate-grid { grid-template-columns: 1fr; }
+  .vol-grid { grid-template-columns: 1fr 1fr; }
+  .spread-inner { grid-template-columns: 1fr; }
+  .spread-image { order: -1; }
+  .impact-band-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .main-nav { display: none; }
+  .mobile-toggle { display: block; }
+  .topbar-inner { justify-content: center; }
+  .ways-tiles { grid-template-columns: 1fr; }
+  .vol-grid { grid-template-columns: 1fr; }
+  .donate-amounts { grid-template-columns: 1fr 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .social-share-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .impact-band-grid { grid-template-columns: 1fr 1fr; }
+  .way-tile { min-height: 320px; padding: 50px 32px; }
+  .gi-hero { min-height: auto; }
+  .gi-hero-text h1 { font-size: clamp(40px, 10vw, 64px); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <span><i class="fas fa-phone"></i> +254 746 571 236</span>
+      <span><i class="fas fa-envelope"></i> careinitiative13@gmail.com</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="get-involved.html" class="active">Get Involved</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="get-involved.html" class="btn btn-orange">Donate Now</a>
+    <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- KINETIC HERO -->
+<section class="gi-hero">
+  <div class="gi-hero-word">ACT.</div>
+  <div class="container">
+    <div class="gi-hero-inner">
+      <div class="gi-hero-text">
+        <div class="eyebrow"><span>Take Action Now</span></div>
+        <h1>
+          <span class="line-white">Together</span>
+          <span class="line-orange">We Change</span>
+          <span class="line-white">Lives.</span>
+        </h1>
+        <p>Every community in Migori County that CARE Initiative transforms starts with one decision — the decision to act. Donate, volunteer, partner, or spread the word. The change begins with you.</p>
+        <div class="gi-hero-actions">
+          <a href="#donate" class="btn btn-orange">Donate Now</a>
+          <a href="#volunteer" class="btn btn-white" style="color:var(--black)">Volunteer</a>
+          <a href="contact.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.4)">Partner With Us</a>
+        </div>
+      </div>
+      <div class="gi-hero-image">
+        <img src="assets/images/care-initiative-image-1.jpeg"
+             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80'"
+             alt="CARE Initiative community" />
+        <div class="gi-hero-image-badge">
+          <span class="num">3</span>
+          <span class="lbl">Ways to Help</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="gi-hero-breadcrumb">
+    <a href="index.html">Home</a>
+    <i class="fas fa-chevron-right"></i>
+    <span>Get Involved</span>
+  </div>
+</section>
+
+<!-- WAYS TO HELP TILES -->
+<section class="ways">
+  <div class="container">
+    <div class="ways-head">
+      <div class="eyebrow"><span>Choose Your Impact</span></div>
+      <h2>Three Ways to Make a <span>Difference.</span></h2>
+    </div>
+  </div>
+  <div class="ways-tiles">
+    <div class="way-tile way-tile-donate">
+      <span class="way-tile-num">01</span>
+      <div class="way-tile-icon"><i class="fas fa-hand-holding-usd"></i></div>
+      <h3>Donate</h3>
+      <p>Your financial contribution — however large or small — directly funds our programs in Migori County. Every shilling feeds a child, protects a family, or equips a young person.</p>
+      <a href="#donate" class="tile-btn">Give Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="way-tile way-tile-volunteer">
+      <span class="way-tile-num">02</span>
+      <div class="way-tile-icon"><i class="fas fa-hands-helping"></i></div>
+      <h3>Volunteer</h3>
+      <p>Share your time, skills, and passion. Whether you're in Migori or anywhere in the world, there's a role for you — from field programs to digital support and fundraising.</p>
+      <a href="#volunteer" class="tile-btn">Join the Team <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="way-tile way-tile-spread">
+      <span class="way-tile-num">03</span>
+      <div class="way-tile-icon"><i class="fas fa-share-alt"></i></div>
+      <h3>Spread the Word</h3>
+      <p>Share our story. Follow us on social media, share our content, talk about us in your networks. Awareness is the first step — and it costs nothing.</p>
+      <a href="#spread" class="tile-btn">Share Our Story <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT BAND -->
+<div class="impact-band">
+  <div class="container">
+    <div class="impact-band-grid">
+      <div>
+        <div class="impact-num">5</div>
+        <div class="impact-lbl">Focus Programs</div>
+      </div>
+      <div>
+        <div class="impact-num">100%</div>
+        <div class="impact-lbl">Community-Led</div>
+      </div>
+      <div>
+        <div class="impact-num">1+</div>
+        <div class="impact-lbl">County Served</div>
+      </div>
+      <div>
+        <div class="impact-num">&infin;</div>
+        <div class="impact-lbl">Lives to Transform</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DONATE SECTION -->
+<section class="donate-section" id="donate">
+  <div class="container">
+    <div class="donate-grid">
+      <div class="donate-text">
+        <div class="eyebrow"><span>Make a Donation</span></div>
+        <h2>Your Support <span>Restores Hope.</span></h2>
+        <p>Every contribution you make goes directly to communities in Migori County. Whether it's KES 500 or KES 50,000 — it makes a real, measurable difference in someone's life.</p>
+        <p>CARE Initiative operates with full financial transparency. Every shilling is tracked and every partner is kept fully informed of how funds are used.</p>
+        <div class="donate-amounts">
+          <div class="amount-card">
+            <span class="ksh">KES 500</span>
+            <span class="impact">Provides a week of meals for one child</span>
+          </div>
+          <div class="amount-card featured">
+            <span class="ksh">KES 2,000</span>
+            <span class="impact">Covers school supplies for one student</span>
+          </div>
+          <div class="amount-card">
+            <span class="ksh">KES 5,000</span>
+            <span class="impact">Funds a mental health session for 10 youth</span>
+          </div>
+          <div class="amount-card">
+            <span class="ksh">Custom</span>
+            <span class="impact">Give what you can — all amounts matter</span>
+          </div>
+        </div>
+        <p style="font-size:14px; color:var(--grey)"><i class="fas fa-shield-alt" style="color:var(--green);margin-right:6px"></i> All donations are securely processed and fully transparent.</p>
+      </div>
+
+      <div class="donate-form">
+        <h3>Complete Your Donation</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Your first name" />
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Your last name" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="demail">Email Address</label>
+          <input type="email" id="demail" placeholder="yourname@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone / M-PESA Number</label>
+          <input type="tel" id="phone" placeholder="+254 7XX XXX XXX" />
+        </div>
+        <div class="form-group">
+          <label for="amount">Donation Amount (KES)</label>
+          <input type="number" id="amount" placeholder="e.g. 2000" />
+        </div>
+        <div class="form-group">
+          <label for="cause">Designate to Program (Optional)</label>
+          <select id="cause">
+            <option value="">Where it's needed most</option>
+            <option>Humanitarian Assistance</option>
+            <option>Child Protection &amp; Orphan Support</option>
+            <option>Mental Health &amp; Psychosocial Support</option>
+            <option>Youth Empowerment</option>
+            <option>Environmental Protection</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message (Optional)</label>
+          <textarea id="message" placeholder="A note to our team..."></textarea>
+        </div>
+        <button class="form-submit" type="button">
+          <i class="fas fa-heart" style="margin-right:8px"></i> Submit Donation
+        </button>
+        <p class="form-note"><i class="fas fa-lock"></i> Your information is secure. M-PESA: +254 746 571 236 | +254 796 283 159</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTEER SECTION -->
+<section class="volunteer" id="volunteer">
+  <div class="container vol-inner">
+    <div class="vol-head">
+      <div class="eyebrow"><span>Join Our Team</span></div>
+      <h2>Volunteer <em>With Purpose.</em></h2>
+      <p>Whether you are in Migori or on the other side of the world — your skills, time, and passion can transform lives. We have volunteer opportunities for everyone.</p>
+    </div>
+    <div class="vol-grid">
+      <div class="vol-card">
+        <div class="vol-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h3>Field Volunteers</h3>
+        <p>Join our teams on the ground in Migori County. Support program delivery, community outreach, event management, and direct beneficiary interaction.</p>
+      </div>
+      <div class="vol-card">
+        <div class="vol-card-icon"><i class="fas fa-laptop"></i></div>
+        <h3>Remote Volunteers</h3>
+        <p>Design, writing, fundraising, social media, data, grant research — contribute your digital skills from anywhere in the world to amplify our impact.</p>
+      </div>
+      <div class="vol-card">
+        <div class="vol-card-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Professional Skills</h3>
+        <p>Doctors, counsellors, lawyers, teachers, engineers — share your professional expertise through skills-based volunteering and mentorship programs.</p>
+      </div>
+    </div>
+    <div class="vol-cta">
+      <h3>Ready to Volunteer?</h3>
+      <p>Contact us directly to discuss your availability, skills, and the best way to get involved. We respond within 48 hours.</p>
+      <div class="vol-cta-btns">
+        <a href="contact.html" class="btn btn-orange">Contact Us to Volunteer</a>
+        <a href="mailto:careinitiative13@gmail.com" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.4)">Email Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPREAD THE WORD -->
+<section class="spread" id="spread">
+  <div class="container">
+    <div class="spread-inner">
+      <div class="spread-text">
+        <div class="eyebrow"><span>Share Our Story</span></div>
+        <h2>Spread the Word. <span>Amplify the Impact.</span></h2>
+        <p>You don't need money to help us change lives. Your voice, your network, and your platforms are powerful tools. Follow us, share our content, and help us reach more donors, volunteers, and partners across the world.</p>
+        <p>Together — through the power of community — we can ensure CARE Initiative reaches every corner of Migori County and beyond.</p>
+        <div class="social-share-grid">
+          <a href="#" class="social-share-btn social-fb"><i class="fab fa-facebook-f"></i> Share on Facebook</a>
+          <a href="#" class="social-share-btn social-tw"><i class="fab fa-twitter"></i> Share on Twitter</a>
+          <a href="#" class="social-share-btn social-ig"><i class="fab fa-instagram"></i> Follow on Instagram</a>
+          <a href="#" class="social-share-btn social-tk"><i class="fab fa-tiktok"></i> Follow on TikTok</a>
+          <a href="#" class="social-share-btn social-wa"><i class="fab fa-whatsapp"></i> Share on WhatsApp</a>
+          <a href="#" class="social-share-btn social-li"><i class="fab fa-linkedin-in"></i> Share on LinkedIn</a>
+        </div>
+      </div>
+      <div class="spread-image">
+        <img src="assets/images/care-initiative-image-2.jpeg"
+             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=800&q=80'"
+             alt="Community impact" />
+        <div class="spread-image-overlay">
+          <p>"Together We Can Change Lives."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container final-cta-inner">
+    <div class="eyebrow"><span>The Time Is Now</span></div>
+    <h2>Walk With Us.<br>Be Part of the <span>Story.</span></h2>
+    <p>Every community transformed. Every child protected. Every young person empowered. It all starts with your decision to act today.</p>
+    <div class="final-cta-btns">
+      <a href="#donate" class="btn btn-orange">Donate Now</a>
+      <a href="contact.html" class="btn btn-white" style="color:var(--black)">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</div>
+        <p>Community Action, Resilience and Equality Initiative — a youth-led, community-based organisation transforming lives in Migori County, Kenya.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Our Programs</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Focus Areas</h4>
+        <ul>
+          <li><a href="programs.html">Humanitarian Assistance</a></li>
+          <li><a href="programs.html">Child Protection</a></li>
+          <li><a href="programs.html">Mental Health Support</a></li>
+          <li><a href="programs.html">Youth Empowerment</a></li>
+          <li><a href="programs.html">Environmental Protection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Migori County, Kenya</li>
+          <li><i class="fas fa-phone"></i> +254 746 571 236</li>
+          <li><i class="fas fa-envelope"></i> careinitiative13@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 CARE Initiative. All rights reserved. | Built with 💚 for Migori</div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

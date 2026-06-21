@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact CARE Initiative — reach out to volunteer, donate, partner, or ask a question. We're based in Migori County, Kenya and respond to every message.">
+  <meta name="keywords" content="contact CARE Initiative, Migori County NGO contact, volunteer Kenya, donate Kenya NGO">
+  <meta name="author" content="CARE Initiative">
+  <meta property="og:title" content="Contact CARE Initiative — Let's Talk">
+  <meta property="og:description" content="Reach out to CARE Initiative in Migori County, Kenya.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://careinitiative.ngo/contact.html">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Contact Us | CARE Initiative</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,900&family=Cormorant+Garamond:ital,wght@0,600;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+<style>
+:root{
+  --g:#457534;--gd:#2f5223;--gx:#1a3a14;
+  --o:#F58F1F;--od:#d97706;
+  --b:#363636;--grey:#7D8285;
+  --cr:#FAFAF7;--w:#fff;
+  --warm:#FDF6EC;
+}
+.ct-wrap*{box-sizing:border-box;margin:0;padding:0;}
+.ct-wrap{font-family:'Open Sans',sans-serif;color:var(--b);line-height:1.7;overflow-x:hidden;}
+.ct-wrap h1,.ct-wrap h2,.ct-wrap h3,.ct-wrap h4{font-family:'Poppins',sans-serif;line-height:1.15;font-weight:800;}
+.ct-wrap a{text-decoration:none;color:inherit;}
+.ct-wrap img{max-width:100%;display:block;}
+.ct-wrap ul{list-style:none;}
+.ct-c{max-width:1200px;margin:0 auto;padding:0 24px;}
+
+/* BUTTONS */
+.ct-btn{display:inline-flex;align-items:center;gap:10px;padding:16px 38px;border-radius:50px;font-family:'Poppins',sans-serif;font-weight:700;font-size:15px;transition:all .3s;border:none;cursor:pointer;}
+.ct-btn-o{background:var(--o);color:#fff;}.ct-btn-o:hover{background:var(--od);transform:translateY(-3px);box-shadow:0 12px 32px rgba(245,143,31,.35);}
+.ct-btn-g{background:var(--g);color:#fff;}.ct-btn-g:hover{background:var(--gd);transform:translateY(-3px);box-shadow:0 12px 32px rgba(69,117,52,.35);}
+.ct-btn-ol{background:transparent;border:2px solid rgba(255,255,255,.5);color:#fff;}.ct-btn-ol:hover{background:var(--o);border-color:var(--o);}
+
+/* TOPBAR */
+.ct-topbar{background:var(--b);color:#bbb;padding:10px 0;font-size:13px;}
+.ct-topbar-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.ct-topbar-in span{margin-right:18px;} .ct-topbar-in i{color:var(--o);margin-right:6px;}
+.ct-topbar-soc a{display:inline-block;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:rgba(255,255,255,.08);margin-left:6px;transition:all .25s;font-size:12px;color:#bbb;}
+.ct-topbar-soc a:hover{background:var(--o);color:#fff;}
+
+/* HEADER */
+.ct-header{background:#fff;padding:16px 0;box-shadow:0 2px 14px rgba(0,0,0,.07);position:sticky;top:0;z-index:200;}
+.ct-header-in{display:flex;justify-content:space-between;align-items:center;gap:20px;}
+.ct-logo{display:flex;align-items:center;gap:12px;}
+.ct-logo-ic{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--g),var(--gd));display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(69,117,52,.3);}
+.ct-logo-ic i{color:var(--o);font-size:22px;}
+.ct-logo-tx{font-family:'Poppins',sans-serif;font-weight:800;font-size:20px;color:var(--g);line-height:1.1;}
+.ct-logo-tx small{display:block;font-size:10px;font-weight:500;color:var(--grey);letter-spacing:1px;text-transform:uppercase;}
+.ct-nav ul{display:flex;gap:28px;}
+.ct-nav a{font-family:'Poppins',sans-serif;font-weight:500;font-size:14px;color:var(--b);transition:color .2s;position:relative;padding-bottom:4px;}
+.ct-nav a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--o);border-radius:2px;transition:width .3s;}
+.ct-nav a:hover::after,.ct-nav a.active::after{width:100%;}
+.ct-nav a:hover,.ct-nav a.active{color:var(--g);}
+.ct-mob{display:none;font-size:24px;cursor:pointer;background:none;border:none;color:var(--b);}
+
+/* HERO */
+.ct-hero{position:relative;min-height:640px;background:var(--gx);display:flex;align-items:stretch;overflow:hidden;}
+.ct-hero-img{position:absolute;top:0;bottom:0;left:0;width:45%;overflow:hidden;}
+.ct-hero-img img{width:100%;height:100%;object-fit:cover;object-position:center;}
+.ct-hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(26,58,20,.3) 0%,rgba(26,58,20,.7) 70%,var(--gx) 100%);}
+.ct-hero-bar{position:absolute;left:43%;top:0;bottom:0;width:5px;background:linear-gradient(to bottom,var(--o),rgba(245,143,31,.1));z-index:2;}
+.ct-hero-right{position:relative;z-index:3;margin-left:48%;padding:80px 60px 120px 40px;display:flex;flex-direction:column;justify-content:center;flex:1;}
+.ct-hero-openquote{font-family:'Cormorant Garamond',serif;font-size:220px;color:rgba(245,143,31,.12);line-height:.7;margin-bottom:-40px;display:block;}
+.ct-hero-pill{display:inline-flex;align-items:center;gap:10px;background:rgba(245,143,31,.15);border:1px solid rgba(245,143,31,.4);border-radius:50px;padding:10px 22px;margin-bottom:24px;width:fit-content;}
+.ct-hero-pill i{color:var(--o);font-size:12px;}
+.ct-hero-pill span{color:var(--o);font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;}
+.ct-hero h1{font-size:68px;font-weight:900;color:#fff;line-height:1;margin-bottom:12px;}
+.ct-hero h1 em{font-style:italic;font-family:'Cormorant Garamond',serif;color:var(--o);font-size:1.1em;font-weight:600;}
+.ct-hero-serif{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:rgba(255,255,255,.65);margin-bottom:28px;line-height:1.5;}
+.ct-hero-sub{color:rgba(255,255,255,.62);font-size:16px;line-height:1.85;max-width:440px;margin-bottom:40px;}
+.ct-hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.ct-bread{position:absolute;bottom:0;left:0;right:0;height:52px;background:var(--o);z-index:4;display:flex;align-items:center;padding:0 40px;font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#fff;gap:10px;}
+.ct-bread a{color:rgba(255,255,255,.75);}
+.ct-bread i{font-size:10px;color:rgba(255,255,255,.6);}
+
+/* SOUL STRIP */
+.ct-soul{background:var(--o);padding:60px 0;position:relative;overflow:hidden;}
+.ct-soul::before{content:'';position:absolute;top:-60px;left:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.07);}
+.ct-soul-in{display:grid;grid-template-columns:1fr auto 1fr;gap:50px;align-items:center;}
+.ct-soul-left h2{font-size:36px;color:#fff;margin-bottom:10px;}
+.ct-soul-left p{color:rgba(255,255,255,.8);font-size:16px;line-height:1.75;}
+.ct-soul-div{width:1px;background:rgba(255,255,255,.3);height:100px;}
+.ct-soul-right{text-align:right;}
+.ct-soul-right p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:rgba(255,255,255,.9);line-height:1.5;}
+.ct-soul-right cite{font-size:13px;font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.65);}
+
+/* MAIN CONTACT */
+.ct-main{padding:110px 0;background:var(--cr);}
+.ct-main-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:70px;align-items:start;}
+.ct-form-wrap{}
+.ct-form-label{font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--o);display:flex;align-items:center;gap:10px;margin-bottom:20px;}
+.ct-form-label::before{content:'';display:block;width:28px;height:2px;background:var(--o);border-radius:2px;}
+.ct-form-wrap h2{font-size:46px;font-weight:900;margin-bottom:10px;}
+.ct-form-wrap h2 em{font-style:italic;font-family:'Playfair Display',serif;color:var(--g);}
+.ct-form-intro{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:var(--grey);margin-bottom:40px;line-height:1.6;}
+.ct-form{display:flex;flex-direction:column;gap:20px;}
+.ct-form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.ct-field{}
+.ct-field label{display:block;font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--b);margin-bottom:10px;}
+.ct-field input,.ct-field textarea,.ct-field select{width:100%;padding:16px 20px;border:2px solid #e8e6e0;border-radius:12px;font-family:'Open Sans',sans-serif;font-size:15px;color:var(--b);background:#fff;transition:all .3s;outline:none;appearance:none;}
+.ct-field input:focus,.ct-field textarea:focus,.ct-field select:focus{border-color:var(--o);box-shadow:0 0 0 4px rgba(245,143,31,.1);}
+.ct-field input::placeholder,.ct-field textarea::placeholder{color:#bbb;}
+.ct-field textarea{resize:vertical;min-height:140px;line-height:1.6;}
+.ct-intent-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:6px;}
+.ct-intent-btn{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;border:2px solid #e8e6e0;background:#fff;cursor:pointer;transition:all .3s;font-family:'Open Sans',sans-serif;}
+.ct-intent-btn:hover,.ct-intent-btn.sel{border-color:var(--o);background:rgba(245,143,31,.06);}
+.ct-intent-btn i{font-size:18px;color:var(--grey);transition:color .3s;}
+.ct-intent-btn:hover i,.ct-intent-btn.sel i{color:var(--o);}
+.ct-intent-btn span{font-size:14px;font-weight:600;color:var(--b);}
+.ct-submit{width:100%;padding:20px;border-radius:50px;background:var(--gx);color:#fff;font-family:'Poppins',sans-serif;font-size:16px;font-weight:700;border:none;cursor:pointer;transition:all .3s;display:flex;align-items:center;justify-content:center;gap:12px;letter-spacing:.5px;position:relative;overflow:hidden;}
+.ct-submit::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--g),var(--gx));transition:opacity .3s;opacity:0;}
+.ct-submit:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(26,58,20,.4);}
+.ct-submit:hover::before{opacity:1;}
+.ct-submit span,.ct-submit i{position:relative;z-index:1;}
+.ct-privacy{text-align:center;font-size:13px;color:var(--grey);margin-top:12px;}
+.ct-privacy i{color:var(--o);margin-right:6px;}
+
+/* DETAILS */
+.ct-details{}
+.ct-details-head{margin-bottom:40px;}
+.ct-details-head h3{font-size:32px;margin-bottom:12px;}
+.ct-details-head h3 span{color:var(--g);}
+.ct-details-head p{color:var(--grey);font-size:15px;line-height:1.8;}
+.ct-contact-cards{display:flex;flex-direction:column;gap:16px;margin-bottom:40px;}
+.ct-contact-card{display:flex;align-items:center;gap:20px;background:#fff;border-radius:16px;padding:24px 24px;box-shadow:0 4px 20px rgba(0,0,0,.05);border-left:4px solid transparent;transition:all .3s;}
+.ct-contact-card:nth-child(1){border-left-color:var(--o);}
+.ct-contact-card:nth-child(2){border-left-color:var(--g);}
+.ct-contact-card:nth-child(3){border-left-color:var(--b);}
+.ct-contact-card:hover{transform:translateX(6px);box-shadow:0 12px 36px rgba(0,0,0,.08);}
+.ct-cc-icon{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.ct-contact-card:nth-child(1) .ct-cc-icon{background:rgba(245,143,31,.12);}
+.ct-contact-card:nth-child(2) .ct-cc-icon{background:rgba(69,117,52,.12);}
+.ct-contact-card:nth-child(3) .ct-cc-icon{background:rgba(54,54,54,.08);}
+.ct-cc-icon i{font-size:24px;}
+.ct-contact-card:nth-child(1) .ct-cc-icon i{color:var(--o);}
+.ct-contact-card:nth-child(2) .ct-cc-icon i{color:var(--g);}
+.ct-contact-card:nth-child(3) .ct-cc-icon i{color:var(--b);}
+.ct-cc-text strong{display:block;font-family:'Poppins',sans-serif;font-size:16px;color:var(--b);margin-bottom:4px;}
+.ct-cc-text span{color:var(--grey);font-size:14px;}
+.ct-cc-text a{color:var(--o);font-weight:600;font-size:14px;}
+.ct-hours{background:#fff;border-radius:16px;padding:28px;box-shadow:0 4px 20px rgba(0,0,0,.05);margin-bottom:28px;}
+.ct-hours h4{font-size:16px;margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+.ct-hours h4 i{color:var(--o);}
+.ct-hours-list{display:flex;flex-direction:column;gap:10px;}
+.ct-hours-item{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding-bottom:10px;border-bottom:1px solid #f0ede8;}
+.ct-hours-item:last-child{border-bottom:none;padding-bottom:0;}
+.ct-hours-item span:first-child{color:var(--grey);}
+.ct-hours-item span:last-child{font-family:'Poppins',sans-serif;font-weight:600;color:var(--b);}
+.ct-hours-item .open{color:var(--g);}
+.ct-social-row{display:flex;gap:12px;}
+.ct-soc-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:12px;font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#fff;transition:all .3s;}
+.ct-soc-btn:hover{transform:translateY(-3px);}
+.ct-soc-btn.fb{background:#1877f2;}.ct-soc-btn.tw{background:#1da1f2;}
+.ct-soc-btn.ig{background:linear-gradient(135deg,#f09433,#e6683c,#dc2743);}.ct-soc-btn.li{background:#0a66c2;}
+.ct-soc-btn.tk{background:#000;}
+
+/* MAP */
+.ct-map-section{position:relative;}
+.ct-map-wrap{position:relative;}
+.ct-map-wrap iframe{width:100%;height:500px;border:none;filter:grayscale(15%) contrast(1.05);display:block;}
+.ct-map-card{position:absolute;top:40px;left:60px;z-index:2;background:#fff;border-radius:20px;padding:36px 36px;max-width:320px;box-shadow:0 20px 60px rgba(0,0,0,.15);border-top:5px solid var(--o);}
+.ct-map-card h3{font-size:22px;margin-bottom:8px;}
+.ct-map-card h3 span{color:var(--g);}
+.ct-map-card p{color:var(--grey);font-size:14px;line-height:1.7;margin-bottom:20px;}
+.ct-map-card-item{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-size:14px;}
+.ct-map-card-item i{color:var(--o);width:18px;}
+.ct-map-card-item span{color:var(--b);}
+
+/* MISSION REMINDER */
+.ct-remind{padding:100px 0;background:var(--b);position:relative;overflow:hidden;}
+.ct-remind::before{content:'"';position:absolute;top:-60px;left:40px;font-family:'Cormorant Garamond',serif;font-size:500px;color:rgba(255,255,255,.02);line-height:1;}
+.ct-remind-in{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;position:relative;z-index:2;}
+.ct-remind-left h2{font-size:48px;color:#fff;margin-bottom:20px;}
+.ct-remind-left h2 em{font-style:italic;font-family:'Cormorant Garamond',serif;color:var(--o);font-size:1.15em;}
+.ct-remind-left p{color:rgba(255,255,255,.6);font-size:16px;line-height:1.85;margin-bottom:32px;}
+.ct-remind-right{position:relative;}
+.ct-remind-quote{background:var(--o);border-radius:24px;padding:50px 44px;position:relative;overflow:hidden;}
+.ct-remind-quote::before{content:'';position:absolute;top:-40px;right:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.08);}
+.ct-remind-quote-mark{font-family:'Cormorant Garamond',serif;font-size:80px;color:rgba(255,255,255,.3);line-height:.6;margin-bottom:10px;display:block;}
+.ct-remind-quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:#fff;line-height:1.5;margin-bottom:24px;}
+.ct-remind-quote cite{font-size:12px;font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);}
+.ct-connection-line{width:100%;height:2px;background:linear-gradient(to right,var(--o),rgba(245,143,31,.1));margin:40px 0;border-radius:2px;}
+.ct-remind-cta{display:flex;gap:14px;flex-wrap:wrap;}
+
+/* FOOTER */
+.ct-footer{background:#111;color:#888;padding:80px 0 0;}
+.ct-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:50px;padding-bottom:60px;}
+.ct-footer h4{color:#fff;font-size:17px;margin-bottom:24px;position:relative;padding-bottom:14px;}
+.ct-footer h4::after{content:'';position:absolute;bottom:0;left:0;width:36px;height:3px;background:var(--o);border-radius:2px;}
+.ct-footer p{font-size:14px;line-height:1.85;}
+.ct-footer ul li{margin-bottom:12px;font-size:14px;}
+.ct-footer ul li a{color:#888;transition:color .2s,padding-left .2s;}
+.ct-footer ul li a:hover{color:var(--o);padding-left:6px;}
+.ct-footer-cl li{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px;color:#888;}
+.ct-footer-cl i{color:var(--o);margin-top:4px;}
+.ct-footer-lw{display:flex;align-items:center;gap:14px;margin-bottom:22px;}
+.ct-footer-li{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--g),var(--gd));display:flex;align-items:center;justify-content:center;}
+.ct-footer-li i{color:var(--o);font-size:22px;}
+.ct-footer-lt{font-family:'Poppins',sans-serif;font-weight:800;font-size:18px;color:#fff;line-height:1.1;}
+.ct-footer-lt small{display:block;font-size:9px;font-weight:500;color:#444;letter-spacing:1.5px;text-transform:uppercase;}
+.ct-footer-soc{margin-top:24px;display:flex;gap:10px;}
+.ct-footer-soc a{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.06);color:#888;font-size:13px;transition:all .25s;}
+.ct-footer-soc a:hover{background:var(--o);color:#fff;}
+.ct-footer-bot{border-top:1px solid rgba(255,255,255,.05);padding:24px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;color:#444;}
+.ct-footer-bot a{color:var(--o);}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .ct-hero-img{width:35%;}
+  .ct-hero-bar{left:33%;}
+  .ct-hero-right{margin-left:38%;padding:80px 30px 120px 30px;}
+  .ct-hero h1{font-size:52px;}
+  .ct-soul-in{grid-template-columns:1fr;text-align:center;}
+  .ct-soul-div{display:none;}
+  .ct-soul-right{text-align:center;}
+  .ct-main-grid{grid-template-columns:1fr;}
+  .ct-map-card{left:20px;max-width:280px;}
+  .ct-remind-in{grid-template-columns:1fr;}
+  .ct-footer-grid{grid-template-columns:1fr 1fr;}
+  .ct-form-row{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
+  .ct-nav{display:none;}.ct-mob{display:block;}
+  .ct-topbar-in{justify-content:center;text-align:center;}
+  .ct-hero-img{display:none;}
+  .ct-hero-bar{display:none;}
+  .ct-hero-right{margin-left:0;padding:80px 20px 120px;}
+  .ct-hero h1{font-size:44px;}
+  .ct-hero-btns{flex-direction:column;align-items:flex-start;}
+  .ct-map-card{position:static;margin:20px;max-width:100%;border-radius:0;}
+  .ct-social-row{flex-wrap:wrap;}
+  .ct-remind-left h2{font-size:36px;}
+  .ct-footer-grid{grid-template-columns:1fr;}
+  .ct-footer-bot{flex-direction:column;text-align:center;}
+  .ct-intent-grid{grid-template-columns:1fr;}
+  .ct-remind-cta{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+<div class="ct-wrap">
+
+<!-- TOPBAR -->
+<div class="ct-topbar">
+  <div class="ct-c ct-topbar-in">
+    <div>
+      <span><i class="fas fa-phone"></i>+254 746 571 236</span>
+      <span><i class="fas fa-envelope"></i>careinitiative13@gmail.com</span>
+    </div>
+    <div class="ct-topbar-soc">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="ct-header site-header">
+  <div class="ct-c ct-header-in">
+    <a href="index.html" class="ct-logo">
+      <div class="ct-logo-ic"><i class="fas fa-hand-holding-heart"></i></div>
+      <div class="ct-logo-tx">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
+    </a>
+    <nav class="ct-nav main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="get-involved.html" class="ct-btn ct-btn-o"><i class="fas fa-heart"></i>Donate Now</a>
+    <button class="ct-mob mobile-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="ct-hero">
+  <div class="ct-hero-img">
+    <img src="assets/images/care-initiative-image-2.jpeg"
+         alt="CARE Initiative community"
+         onerror="this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=85'">
+  </div>
+  <div class="ct-hero-bar"></div>
+  <div class="ct-hero-right">
+    <span class="ct-hero-openquote">"</span>
+    <div class="ct-hero-pill"><i class="fas fa-heart"></i><span>We would love to hear from you</span></div>
+    <h1>Let's <em>Talk.</em></h1>
+    <p class="ct-hero-serif">Every great partnership begins with a single conversation.</p>
+    <p class="ct-hero-sub">
+      Whether you want to volunteer, donate, partner, or simply ask a question
+      about our work in Migori County — reach out. We read every message, and
+      we respond to every person. You matter to us.
+    </p>
+    <div class="ct-hero-btns">
+      <a href="#contact-form" class="ct-btn ct-btn-o"><i class="fas fa-paper-plane"></i>Send Us a Message</a>
+      <a href="tel:+254746571236" class="ct-btn ct-btn-ol"><i class="fas fa-phone"></i>Call Us Now</a>
+    </div>
+  </div>
+  <div class="ct-bread">
+    <a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Contact</span>
+  </div>
+</section>
+
+<!-- SOUL STRIP -->
+<section class="ct-soul">
+  <div class="ct-c ct-soul-in">
+    <div class="ct-soul-left">
+      <h2>We are Real People.<br>Behind a Real Mission.</h2>
+      <p>Every message you send lands in the hands of a youth-led team that genuinely cares. No bots. No corporate layers. Just people who love their community and are working every day to make it better.</p>
+    </div>
+    <div class="ct-soul-div"></div>
+    <div class="ct-soul-right">
+      <p>"Community is much more than belonging to something — it's about doing something together that makes belonging matter."</p>
+      <cite>— CARE Initiative Core Values</cite>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTACT -->
+<section class="ct-main" id="contact-form">
+  <div class="ct-c">
+    <div class="ct-main-grid">
+
+      <!-- FORM -->
+      <div class="ct-form-wrap">
+        <div class="ct-form-label">Send a Message</div>
+        <h2>Start a <em>Conversation.</em></h2>
+        <p class="ct-form-intro">"We read every message. We respond to every person. Your story matters to us."</p>
+
+        <form class="ct-form" onsubmit="return false;">
+
+          <div class="ct-field">
+            <label>What brings you here?</label>
+            <div class="ct-intent-grid">
+              <div class="ct-intent-btn sel" onclick="this.classList.toggle('sel')">
+                <i class="fas fa-hands-helping"></i><span>Volunteer</span>
+              </div>
+              <div class="ct-intent-btn" onclick="this.classList.toggle('sel')">
+                <i class="fas fa-donate"></i><span>Donate</span>
+              </div>
+              <div class="ct-intent-btn" onclick="this.classList.toggle('sel')">
+                <i class="fas fa-handshake"></i><span>Partner With Us</span>
+              </div>
+              <div class="ct-intent-btn" onclick="this.classList.toggle('sel')">
+                <i class="fas fa-question-circle"></i><span>General Enquiry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ct-form-row">
+            <div class="ct-field">
+              <label>Your Full Name</label>
+              <input type="text" placeholder="e.g. Klyne Keegan">
+            </div>
+            <div class="ct-field">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div class="ct-form-row">
+            <div class="ct-field">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+254 700 000 000">
+            </div>
+            <div class="ct-field">
+              <label>Organisation (if any)</label>
+              <input type="text" placeholder="Optional">
+            </div>
+          </div>
+
+          <div class="ct-field">
+            <label>Subject</label>
+            <input type="text" placeholder="e.g. I'd like to volunteer this August">
+          </div>
+
+          <div class="ct-field">
+            <label>Your Message</label>
+            <textarea placeholder="Tell us your story, your question, or how you'd like to be part of the CARE Initiative movement..."></textarea>
+          </div>
+
+          <div class="ct-field">
+            <label>Country You're Reaching Us From</label>
+            <input type="text" placeholder="e.g. Kenya, USA, UK, Germany...">
+          </div>
+
+          <button type="submit" class="ct-submit">
+            <i class="fas fa-paper-plane"></i>
+            <span>Send My Message</span>
+          </button>
+
+          <p class="ct-privacy"><i class="fas fa-lock"></i>Your information is private and will never be shared with third parties.</p>
+        </form>
+      </div>
+
+      <!-- DETAILS -->
+      <div class="ct-details">
+        <div class="ct-details-head">
+          <h3>Come Find <span>Us.</span></h3>
+          <p>We are rooted to touching every life and our conversations reach every corner of the world. Here's how to reach us directly.</p>
+        </div>
+
+        <div class="ct-contact-cards">
+          <div class="ct-contact-card">
+            <div class="ct-cc-icon"><i class="fas fa-phone"></i></div>
+            <div class="ct-cc-text">
+              <strong>Call Us</strong>
+              <span>+254 746 571 236<br>+254 796 283 159</span>
+            </div>
+          </div>
+          <div class="ct-contact-card">
+            <div class="ct-cc-icon"><i class="fas fa-envelope"></i></div>
+            <div class="ct-cc-text">
+              <strong>Email Us</strong>
+              <a href="mailto:careinitiative13@gmail.com">careinitiative13@gmail.com</a>
+            </div>
+          </div>
+          <div class="ct-contact-card">
+            <div class="ct-cc-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ct-cc-text">
+              <strong>Find Us</strong>
+              <span>Migori County, Kenya<br>With potential to scale globally</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ct-hours">
+          <h4><i class="fas fa-clock"></i>We Are Available</h4>
+          <div class="ct-hours-list">
+            <div class="ct-hours-item"><span>Monday – Friday</span><span class="open">8:00 AM – 6:00 PM EAT</span></div>
+            <div class="ct-hours-item"><span>Saturday</span><span class="open">9:00 AM – 4:00 PM EAT</span></div>
+            <div class="ct-hours-item"><span>Sunday</span><span>Community Events Only</span></div>
+            <div class="ct-hours-item"><span>Emergency / Crisis</span><span class="open">Always — Call +254 746 571 236</span></div>
+          </div>
+        </div>
+
+        <div class="ct-contact-cards" style="margin-bottom:24px;">
+          <div class="ct-contact-card" style="border-left-color:var(--g);">
+            <div class="ct-cc-icon" style="background:rgba(69,117,52,.12);"><i class="fas fa-futbol" style="color:var(--g);"></i></div>
+            <div class="ct-cc-text">
+              <strong>August Talent Cup 2026</strong>
+              <span>Team registration &amp; sponsorship enquiries welcome</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ct-social-row">
+          <a href="#" class="ct-soc-btn fb"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="ct-soc-btn tw"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="ct-soc-btn ig"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="ct-soc-btn li"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="ct-soc-btn tk"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="ct-map-section">
+  <div class="ct-map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127551!2d34.4572!3d-1.0634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182b8d24a1c20001%3A0x40096b89f20d2ea7!2sMigori%2C%20Kenya!5e0!3m2!1sen!2sus!4v1"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <div class="ct-map-card">
+      <h3>We Are in <span>Migori.</span></h3>
+      <p>Our roots are here. Our work is here. And our conversations — with people from around the world — start right here.</p>
+      <div class="ct-map-card-item"><i class="fas fa-map-marker-alt"></i><span>Migori County, Kenya</span></div>
+      <div class="ct-map-card-item"><i class="fas fa-phone"></i><span>+254 746 571 236</span></div>
+      <div class="ct-map-card-item"><i class="fas fa-envelope"></i><span>careinitiative13@gmail.com</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- MISSION REMINDER -->
+<section class="ct-remind">
+  <div class="ct-c ct-remind-in">
+    <div class="ct-remind-left">
+      <h2>Before You Leave —<br>Remember <em>Why You Came.</em></h2>
+      <p>Behind every message you send is a community in Migori County waiting for hope. Behind every donation is a child who gets to eat, a young person who gets to dream, a family that gets to heal.</p>
+      <p style="color:rgba(255,255,255,.6);font-size:16px;line-height:1.85;margin-bottom:32px;">You don't need to be rich. You don't need to be in Kenya. You just need to care — and you are already here, which tells us you do.</p>
+      <div class="ct-connection-line"></div>
+      <div class="ct-remind-cta">
+        <a href="get-involved.html" class="ct-btn ct-btn-o"><i class="fas fa-hands-helping"></i>Get Involved Today</a>
+        <a href="programs.html" class="ct-btn ct-btn-g"><i class="fas fa-compass"></i>See Our Programs</a>
+      </div>
+    </div>
+    <div class="ct-remind-right">
+      <div class="ct-remind-quote">
+        <span class="ct-remind-quote-mark">"</span>
+        <p>Walk with us. Be part of the story that truly matters. Community is much more than belonging to something — it's about doing something together.</p>
+        <cite>— CARE Initiative</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ct-footer">
+  <div class="ct-c">
+    <div class="ct-footer-grid">
+      <div>
+        <div class="ct-footer-lw">
+          <div class="ct-footer-li"><i class="fas fa-hand-holding-heart"></i></div>
+          <div class="ct-footer-lt">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
+        </div>
+        <p>Community Action, Resilience and Equality Initiative — a youth-led organisation transforming lives in Migori County, Kenya, built to scale globally.</p>
+        <div class="ct-footer-soc">
+          <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li><li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Programs</h4>
+        <ul>
+          <li><a href="programs.html">Humanitarian Assistance</a></li>
+          <li><a href="programs.html">Child Protection</a></li>
+          <li><a href="programs.html">Mental Health Support</a></li>
+          <li><a href="programs.html">Youth Empowerment</a></li>
+          <li><a href="programs.html">Environmental Protection</a></li>
+          <li><a href="programs.html">August Talent Cup 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="ct-footer-cl">
+          <li><i class="fas fa-map-marker-alt"></i><span>Migori County, Kenya</span></li>
+          <li><i class="fas fa-phone"></i><span>+254 746 571 236</span></li>
+          <li><i class="fas fa-phone"></i><span>+254 796 283 159</span></li>
+          <li><i class="fas fa-envelope"></i><span>careinitiative13@gmail.com</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ct-footer-bot">
+      <span>© 2026 CARE Initiative. All rights reserved.</span>
+      <span>Built with 💚 for Migori &amp; the World | <a href="contact.html">Partner With Us</a></span>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
