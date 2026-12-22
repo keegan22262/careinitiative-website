@@ -19,14 +19,27 @@ careinitiative-website/
 ├── programs.html
 ├── get-involved.html
 ├── contact.html
+├── stories/
+│   ├── community-action-migori.html
+│   ├── mental-health-matters.html
+│   └── planting-trees-planting-hope.html
 └── assets/
     ├── images/
     ├── css/
     │   ├── global.css
-    │   └── animations.css
+    │   ├── animations.css
+    │   └── pages/
+    │       ├── about.css
+    │       ├── contact.css
+    │       ├── get-involved.css
+    │       ├── index.css
+    │       ├── programs.css
+    │       └── story.css
     └── js/
         └── main.js
 ```
+
+All site photos are stored locally in `assets/images/` as JPEGs. They were originally sourced from Unsplash. Google Fonts, Font Awesome, and Google Maps are still loaded externally.
 
 ## Local preview
 ```bash
