@@ -1,4 +1,5 @@
 .care-container {
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
@@ -182,6 +183,14 @@
     display: none;
   }
 
+  .care-logo-text small {
+    display: none;
+  }
+
+  .care-logo-text {
+    white-space: nowrap;
+  }
+
   .care-mobile-toggle {
     display: block;
   }
@@ -200,5 +209,43 @@
     padding: 12px 0;
     border-bottom: 1px solid #f0f0ed;
     font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .care-header-inner {
+    gap: 8px;
+  }
+
+  .care-logo {
+    gap: 8px;
+  }
+
+  .care-logo-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+  }
+
+  .care-logo-text {
+    font-size: 16px;
+  }
+
+  .care-header-inner > .care-btn {
+    gap: 6px;
+    padding: 10px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .care-mobile-toggle {
+    flex: 0 0 auto;
+    padding: 4px;
+  }
+}
+
+@media (max-width: 385px) {
+  .care-header-inner > .care-btn {
+    display: none;
   }
 }
