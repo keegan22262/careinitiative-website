@@ -4,13 +4,14 @@
    ============================================================ */
 
 :root {
-  --green:     #457534;
-  --green-dk:  #2f5223;
-  --green-xl:  #1a3a14;
-  --orange:    #F58F1F;
-  --orange-dk: #d97706;
-  --black:     #363636;
-  --grey:      #7D8285;
+  --brand-navy:      #173A56;
+  --brand-navy-deep: #102C41;
+  --brand-teal:      #20A58A;
+  --brand-teal-deep: #11745F;
+  --brand-gold:      #FF8700;
+  --brand-gold-deep: #A65300;
+  --black:           var(--brand-navy);
+  --grey:            #687586;
   --cream:     #FAFAF7;
   --white:     #ffffff;
 }
