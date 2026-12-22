@@ -7,7 +7,7 @@
 
 .care-topbar {
   padding: 10px 0;
-  background: #363636;
+  background: var(--brand-navy-deep);
   color: #fff;
   font-size: 13px;
 }
@@ -26,7 +26,7 @@
 
 .care-topbar-left i {
   margin-right: 6px;
-  color: #f58f1f;
+  color: var(--brand-gold);
 }
 
 .care-topbar-right a {
@@ -44,7 +44,7 @@
 }
 
 .care-topbar-right a:hover {
-  background: #f58f1f;
+  background: var(--brand-teal-deep);
 }
 
 .care-header {
@@ -76,17 +76,17 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #457534, #2f5223);
-  box-shadow: 0 4px 14px rgba(69,117,52,.3);
+  background: linear-gradient(135deg, var(--brand-teal), var(--brand-teal-deep));
+  box-shadow: 0 4px 14px rgba(32,165,138,.3);
 }
 
 .care-logo-icon i {
-  color: #f58f1f;
+  color: var(--brand-gold);
   font-size: 22px;
 }
 
 .care-logo-text {
-  color: #457534;
+  color: var(--brand-navy);
   font-family: 'Poppins', sans-serif;
   font-size: 20px;
   font-weight: 800;
@@ -95,7 +95,7 @@
 
 .care-logo-text small {
   display: block;
-  color: #7d8285;
+  color: var(--grey);
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 1px;
@@ -110,7 +110,7 @@
 .care-nav a {
   position: relative;
   padding-bottom: 4px;
-  color: #363636;
+  color: var(--brand-navy);
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
   font-weight: 500;
@@ -125,7 +125,7 @@
   width: 0;
   height: 2px;
   border-radius: 2px;
-  background: #f58f1f;
+  background: var(--brand-gold);
   content: '';
   transition: width .3s ease;
 }
@@ -137,7 +137,7 @@
 
 .care-nav a:hover,
 .care-nav a.active {
-  color: #457534;
+  color: var(--brand-teal-deep);
 }
 
 .care-btn {
@@ -155,13 +155,21 @@
 }
 
 .care-btn-primary {
-  background: #f58f1f;
+  background: var(--brand-navy);
   color: #fff;
 }
 
+.care-header .care-btn-primary {
+  color: #fff;
+}
+
+.care-btn-primary i {
+  color: var(--brand-gold);
+}
+
 .care-btn-primary:hover {
-  background: #d97706;
-  box-shadow: 0 8px 20px rgba(245,143,31,.3);
+  background: var(--brand-navy-deep);
+  box-shadow: 0 8px 20px rgba(23,58,86,.3);
   transform: translateY(-2px);
 }
 
@@ -169,7 +177,7 @@
   display: none;
   border: 0;
   background: none;
-  color: #363636;
+  color: var(--brand-navy);
   font-size: 24px;
   cursor: pointer;
 }
