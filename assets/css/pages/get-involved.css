@@ -185,7 +185,7 @@ img { max-width: 100%; display: block; }
 
 /* ══ VOLUNTEER SECTION ══ */
 .volunteer { padding: 110px 0; background: var(--green-xl); position: relative; overflow: hidden; }
-.volunteer::before { content: ''; position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1600&q=80') center/cover no-repeat; opacity: 0.08; }
+.volunteer::before { content: ''; position: absolute; inset: 0; background: url('../../images/community-outreach.jpg') center/cover no-repeat; opacity: 0.08; }
 .vol-inner { position: relative; z-index: 2; }
 .vol-head { text-align: center; margin-bottom: 60px; }
 .vol-head .eyebrow { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px; }
