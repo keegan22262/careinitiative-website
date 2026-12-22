@@ -4,34 +4,46 @@
    ============================================================ */
 
 :root {
-  --brand-navy:      #173A56;
-  --brand-navy-deep: #102C41;
-  --brand-teal:      #20A58A;
-  --brand-teal-deep: #11745F;
-  --brand-gold:      #FF8700;
-  --brand-gold-deep: #A65300;
-  --black:           var(--brand-navy);
-  --grey:            #687586;
-  --cream:     #FAFAF7;
-  --white:     #ffffff;
+  --brand-navy: #173a56;
+  --brand-navy-deep: #102c41;
+  --brand-teal: #20a58a;
+  --brand-teal-deep: #11745f;
+  --brand-gold: #ff8700;
+  --brand-gold-deep: #a65300;
+  --black: var(--brand-navy);
+  --grey: #687586;
+  --cream: #fafaf7;
+  --white: #ffffff;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  font-family: 'Open Sans', sans-serif;
+  font-family: "Open Sans", sans-serif;
   color: var(--black);
   line-height: 1.7;
   font-size: 16px;
   overflow-x: hidden;
 }
 
-img { max-width: 100%; display: block; }
-a { text-decoration: none; color: inherit; }
-ul { list-style: none; }
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
