@@ -9,6 +9,7 @@
     /* ── BUTTONS ── */
     .care-btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 15px; transition: all 0.25s ease; border: none; cursor: pointer; }
     .care-btn-primary { background: var(--brand-navy); color: #fff; }
+    .care-wrap .care-btn-primary { color: #fff; }
     .care-btn-primary:hover { background: var(--brand-navy-deep); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(23,58,86,.3); }
     .care-btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
     .care-btn-outline:hover { background: #fff; color: var(--brand-teal-deep); }
@@ -43,11 +44,12 @@
     .care-hope-call strong { font-family: 'Poppins', sans-serif; color: var(--brand-navy); }
 
     /* ── STATS ── */
-    .care-stats { padding: 70px 0; background: #fff; border-top: 1px solid #f0f0ed; border-bottom: 1px solid #f0f0ed; }
+    .care-stats { padding: 70px 0; background: var(--brand-navy); }
     .care-stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center; }
-    .care-stat-num { font-family: 'Poppins', sans-serif; font-size: 52px; font-weight: 800; color: var(--brand-teal-deep); line-height: 1; }
-    .care-stat-num span { color: var(--brand-gold-deep); }
-    .care-stat-label { font-family: 'Poppins', sans-serif; color: #687586; margin-top: 10px; font-size: 15px; }
+    .care-stats-grid > .reveal { padding: 24px 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; }
+    .care-stat-num { font-family: 'Poppins', sans-serif; font-size: 52px; font-weight: 800; color: var(--brand-teal); line-height: 1; }
+    .care-stat-num span { color: var(--brand-gold); }
+    .care-stat-label { font-family: 'Poppins', sans-serif; color: rgba(255,255,255,0.85); margin-top: 10px; font-size: 15px; }
 
     /* ── FOCUS AREAS ── */
     .care-causes { padding: 100px 0; background: #FAFAF7; }
