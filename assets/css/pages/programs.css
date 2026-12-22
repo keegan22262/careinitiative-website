@@ -18,22 +18,6 @@ img { max-width: 100%; display: block; }
 .btn-white { background: #fff; color: var(--black); }
 .btn-outline { background: transparent; border: 2px solid currentColor; }
 
-.topbar { background: var(--black); color: #fff; padding: 10px 0; font-size: 13px; }
-.topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
-.topbar-left span { margin-right: 20px; }
-.topbar-left i { color: var(--orange); margin-right: 6px; }
-.topbar-right a { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.1); margin-left: 6px; font-size: 12px; }
-.topbar-right a:hover { background: var(--orange); }
-
-.site-header { background: #fff; padding: 18px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 200; }
-.header-inner { display: flex; justify-content: space-between; align-items: center; position: relative; }
-.logo { display: flex; align-items: center; gap: 10px; font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 22px; color: var(--green); }
-.logo i { color: var(--orange); font-size: 26px; }
-.main-nav ul { display: flex; gap: 32px; }
-.main-nav a { font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 15px; color: var(--black); }
-.main-nav a:hover, .main-nav a.active { color: var(--green); }
-.mobile-toggle { display: none; font-size: 24px; color: var(--black); background: none; border: none; cursor: pointer; }
-
 /* HERO */
 .prog-hero { background: var(--green-xl); min-height: 60vh; display: flex; align-items: center; position: relative; overflow: hidden; padding: 90px 0; }
 .prog-hero::before { content: 'PROGRAMS'; position: absolute; top: 50%; right: -40px; transform: translateY(-50%); font-family: 'Playfair Display', serif; font-size: clamp(80px, 18vw, 220px); font-weight: 800; color: rgba(255,255,255,0.03); letter-spacing: -4px; }
@@ -106,7 +90,5 @@ img { max-width: 100%; display: block; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 768px) {
-  .main-nav { display: none; }
-  .mobile-toggle { display: block; }
   .footer-grid { grid-template-columns: 1fr; }
 }
