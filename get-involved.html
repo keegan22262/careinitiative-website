@@ -12,32 +12,35 @@
   <link rel="stylesheet" href="assets/css/animations.css" />
 
 <link rel="stylesheet" href="assets/css/pages/get-involved.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
 </head>
 
 <body>
 
 <!-- TOP BAR -->
-<div class="topbar">
-  <div class="container topbar-inner">
-    <div class="topbar-left">
-      <span><i class="fas fa-phone"></i> +254 746 571 236</span>
-      <span><i class="fas fa-envelope"></i> careinitiative13@gmail.com</span>
+<div class="care-topbar">
+  <div class="care-container care-topbar-inner">
+    <div class="care-topbar-left">
+      <span><i class="fas fa-phone"></i>+254 746 571 236</span>
+      <span><i class="fas fa-envelope"></i>careinitiative13@gmail.com</span>
     </div>
-    <div class="topbar-right">
-      <a href="#"><i class="fab fa-facebook-f"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-tiktok"></i></a>
-      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    <div class="care-topbar-right">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 </div>
 
-<!-- HEADER -->
-<header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</a>
-    <nav class="main-nav">
+<header class="care-header site-header">
+  <div class="care-container care-header-inner">
+    <a href="index.html" class="care-logo">
+      <div class="care-logo-icon"><i class="fas fa-hand-holding-heart"></i></div>
+      <div class="care-logo-text">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
+    </a>
+    <nav class="care-nav main-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -46,8 +49,10 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <a href="get-involved.html" class="btn btn-orange">Donate Now</a>
-    <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+    <a href="get-involved.html" class="care-btn care-btn-primary"><i class="fas fa-heart"></i> Donate Now</a>
+    <button class="care-mobile-toggle mobile-toggle" type="button" aria-label="Toggle menu">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
   </div>
 </header>
 
@@ -71,8 +76,7 @@
         </div>
       </div>
       <div class="gi-hero-image">
-        <img src="assets/images/care-initiative-image-1.jpeg"
-             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80'"
+        <img src="assets/images/care-community-impact.jpg"
              alt="CARE Initiative community" />
         <div class="gi-hero-image-badge">
           <span class="num">3</span>
@@ -172,7 +176,7 @@
             <span class="impact">Give what you can — all amounts matter</span>
           </div>
         </div>
-        <p style="font-size:14px; color:var(--grey)"><i class="fas fa-shield-alt" style="color:var(--green);margin-right:6px"></i> All donations are securely processed and fully transparent.</p>
+        <p style="font-size:14px; color:var(--grey)"><i class="fas fa-shield-alt" style="color:var(--brand-teal-deep);margin-right:6px"></i> All donations are securely processed and fully transparent.</p>
       </div>
 
       <div class="donate-form">
@@ -278,8 +282,7 @@
         </div>
       </div>
       <div class="spread-image">
-        <img src="assets/images/care-initiative-image-2.jpeg"
-             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=800&q=80'"
+        <img src="assets/images/youth-empowerment.jpg"
              alt="Community impact" />
         <div class="spread-image-overlay">
           <p>"Together We Can Change Lives."</p>
