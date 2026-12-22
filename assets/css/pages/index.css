@@ -15,7 +15,7 @@
     .care-btn-outline:hover { background: #fff; color: var(--brand-teal-deep); }
 
     /* ── HERO ── */
-    .care-hero { position: relative; min-height: 640px; background: linear-gradient(rgba(23,58,86,0.55), rgba(17,116,95,0.65)), url('../../images/care-community-impact.jpg') center/cover no-repeat; display: flex; align-items: center; color: #fff; }
+    .care-hero { position: relative; min-height: max(700px, calc(100vh - 140px)); background: linear-gradient(rgba(23,58,86,0.55), rgba(17,116,95,0.65)), url('../../images/care-community-impact.jpg') center/cover no-repeat; display: flex; align-items: center; color: #fff; }
     .care-hero-content { max-width: 660px; padding: 90px 0; }
     .care-hero-tag { display: inline-block; font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 15px; color: var(--brand-gold); margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
     .care-hero h1 { font-size: 58px; font-weight: 800; color: #fff; margin-bottom: 20px; text-shadow: 0 2px 12px rgba(0,0,0,0.25); }
