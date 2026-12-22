@@ -19,35 +19,35 @@
   <link rel="stylesheet" href="assets/css/global.css">
   <link rel="stylesheet" href="assets/css/animations.css">
 <link rel="stylesheet" href="assets/css/pages/contact.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
 </head>
 <body>
 <div class="ct-wrap">
 
 <!-- TOPBAR -->
-<div class="ct-topbar">
-  <div class="ct-c ct-topbar-in">
-    <div>
+<div class="care-topbar">
+  <div class="care-container care-topbar-inner">
+    <div class="care-topbar-left">
       <span><i class="fas fa-phone"></i>+254 746 571 236</span>
       <span><i class="fas fa-envelope"></i>careinitiative13@gmail.com</span>
     </div>
-    <div class="ct-topbar-soc">
-      <a href="#"><i class="fab fa-facebook-f"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-linkedin-in"></i></a>
-      <a href="#"><i class="fab fa-tiktok"></i></a>
+    <div class="care-topbar-right">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 </div>
 
-<!-- HEADER -->
-<header class="ct-header site-header">
-  <div class="ct-c ct-header-in">
-    <a href="index.html" class="ct-logo">
-      <div class="ct-logo-ic"><i class="fas fa-hand-holding-heart"></i></div>
-      <div class="ct-logo-tx">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
+<header class="care-header site-header">
+  <div class="care-container care-header-inner">
+    <a href="index.html" class="care-logo">
+      <div class="care-logo-icon"><i class="fas fa-hand-holding-heart"></i></div>
+      <div class="care-logo-text">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
     </a>
-    <nav class="ct-nav main-nav">
+    <nav class="care-nav main-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -56,17 +56,18 @@
         <li><a href="contact.html" class="active">Contact</a></li>
       </ul>
     </nav>
-    <a href="get-involved.html" class="ct-btn ct-btn-o"><i class="fas fa-heart"></i>Donate Now</a>
-    <button class="ct-mob mobile-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+    <a href="get-involved.html" class="care-btn care-btn-primary"><i class="fas fa-heart"></i> Donate Now</a>
+    <button class="care-mobile-toggle mobile-toggle" type="button" aria-label="Toggle menu">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
   </div>
 </header>
 
 <!-- HERO -->
 <section class="ct-hero">
   <div class="ct-hero-img">
-    <img src="assets/images/care-initiative-image-2.jpeg"
-         alt="CARE Initiative community"
-         onerror="this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=85'">
+    <img src="assets/images/care-community-impact.jpg"
+         alt="CARE Initiative community">
   </div>
   <div class="ct-hero-bar"></div>
   <div class="ct-hero-right">
@@ -223,8 +224,8 @@
         </div>
 
         <div class="ct-contact-cards" style="margin-bottom:24px;">
-          <div class="ct-contact-card" style="border-left-color:var(--g);">
-            <div class="ct-cc-icon" style="background:rgba(69,117,52,.12);"><i class="fas fa-futbol" style="color:var(--g);"></i></div>
+          <div class="ct-contact-card" style="border-left-color:var(--brand-teal-deep);">
+            <div class="ct-cc-icon" style="background:rgba(32,165,138,.12);"><i class="fas fa-futbol" style="color:var(--brand-teal-deep);"></i></div>
             <div class="ct-cc-text">
               <strong>August Talent Cup 2026</strong>
               <span>Team registration &amp; sponsorship enquiries welcome</span>
