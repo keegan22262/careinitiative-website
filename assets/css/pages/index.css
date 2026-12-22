@@ -46,7 +46,6 @@
     /* ── STATS ── */
     .care-stats { padding: 70px 0; background: var(--brand-navy); }
     .care-stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center; }
-    .care-stats-grid > .reveal { padding: 24px 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; }
     .care-stat-num { font-family: 'Poppins', sans-serif; font-size: 52px; font-weight: 800; color: var(--brand-teal); line-height: 1; }
     .care-stat-num span { color: var(--brand-gold); }
     .care-stat-label { font-family: 'Poppins', sans-serif; color: rgba(255,255,255,0.85); margin-top: 10px; font-size: 15px; }
