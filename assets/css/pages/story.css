@@ -219,6 +219,7 @@
   align-items: center;
   gap: 10px;
   background: var(--brand-navy);
+  color: #fff;
 }
 
 .story-cta .btn:hover {
