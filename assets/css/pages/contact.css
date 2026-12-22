@@ -7,7 +7,7 @@
   --warm:#FDF6EC;
 }
 .ct-wrap*{box-sizing:border-box;margin:0;padding:0;}
-.ct-wrap{font-family:'Open Sans',sans-serif;color:var(--b);line-height:1.7;overflow-x:hidden;}
+.ct-wrap{font-family:'Open Sans',sans-serif;color:var(--b);line-height:1.7;overflow-x:clip;}
 .ct-wrap h1,.ct-wrap h2,.ct-wrap h3,.ct-wrap h4{font-family:'Poppins',sans-serif;line-height:1.15;font-weight:800;}
 .ct-wrap a{text-decoration:none;color:inherit;}
 .ct-wrap img{max-width:100%;display:block;}
