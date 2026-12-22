@@ -186,11 +186,11 @@ img { max-width: 100%; display: block; }
 .social-share-btn { display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 12px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 14px; transition: transform 0.25s, box-shadow 0.25s; color: #fff; }
 .social-share-btn:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,0.15); }
 .social-share-btn i { font-size: 20px; }
-.social-fb { background: #1877F2; }
-.social-tw { background: #1DA1F2; }
-.social-ig { background: linear-gradient(135deg, #833AB4, #FD1D1D, #F77737); }
+.social-fb { background: #0B64C0; }
+.social-tw { background: #0A6EAA; }
+.social-ig { background: linear-gradient(135deg, #682C91, #A61E4D, #A44717); }
 .social-tk { background: #010101; }
-.social-wa { background: #25D366; }
+.social-wa { background: #0B7A43; }
 .social-li { background: #0A66C2; }
 .spread-image { position: relative; }
 .spread-image img { border-radius: 16px; height: 460px; width: 100%; object-fit: cover; }
