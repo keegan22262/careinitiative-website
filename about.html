@@ -12,29 +12,33 @@
   <link rel="stylesheet" href="assets/css/animations.css" />
 
 <link rel="stylesheet" href="assets/css/pages/about.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container topbar-inner">
-    <div class="topbar-left">
-      <span><i class="fas fa-phone"></i> +254 746 571 236</span>
-      <span><i class="fas fa-envelope"></i> careinitiative13@gmail.com</span>
+<div class="care-topbar">
+  <div class="care-container care-topbar-inner">
+    <div class="care-topbar-left">
+      <span><i class="fas fa-phone"></i>+254 746 571 236</span>
+      <span><i class="fas fa-envelope"></i>careinitiative13@gmail.com</span>
     </div>
-    <div class="topbar-right">
-      <a href="#"><i class="fab fa-facebook-f"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-tiktok"></i></a>
-      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    <div class="care-topbar-right">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 </div>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</a>
-    <nav class="main-nav">
+<header class="care-header site-header">
+  <div class="care-container care-header-inner">
+    <a href="index.html" class="care-logo">
+      <div class="care-logo-icon"><i class="fas fa-hand-holding-heart"></i></div>
+      <div class="care-logo-text">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
+    </a>
+    <nav class="care-nav main-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html" class="active">About</a></li>
@@ -43,8 +47,10 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <a href="get-involved.html" class="btn btn-orange">Donate Now</a>
-    <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+    <a href="get-involved.html" class="care-btn care-btn-primary"><i class="fas fa-heart"></i> Donate Now</a>
+    <button class="care-mobile-toggle mobile-toggle" type="button" aria-label="Toggle menu">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
   </div>
 </header>
 
@@ -65,27 +71,27 @@
       <a href="get-involved.html" class="btn btn-orange">Join Our Mission</a>
     </div>
     <div class="who-image">
-      <img src="assets/images/care-initiative-image-1.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80'" alt="CARE Initiative community work">
+      <img src="assets/images/care-community-impact.jpg" alt="CARE Initiative community work">
       <div class="who-image-badge"><span class="num">5</span><span class="lbl">Focus Areas</span></div>
     </div>
   </div>
 </section>
 
 <div class="strip">
-  <div class="strip-photo"><img src="assets/images/care-initiative-image-2.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=600&q=80'" alt="CARE Initiative beneficiaries"></div>
+  <div class="strip-photo"><img src="assets/images/youth-empowerment.jpg" alt="CARE Initiative beneficiaries"></div>
   <div class="strip-icon">
     <i class="fas fa-seedling"></i>
     <h3>Community-Led</h3>
     <p>Every program is shaped by the people it serves — not imposed from outside.</p>
   </div>
-  <div class="strip-photo"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=80" alt="Community gathering"></div>
+  <div class="strip-photo"><img src="assets/images/school-community-support.jpg" alt="Community gathering"></div>
 </div>
 
 <section class="vm">
   <div class="container vm-grid">
     <div class="vm-text">
       <span class="eyebrow">Vision &amp; Mission</span>
-      <h2>What Drives <span style="color:var(--orange)">Everything We Do.</span></h2>
+      <h2>What Drives <span style="color:var(--brand-gold)">Everything We Do.</span></h2>
       <p><strong style="color:#fff">Our Vision:</strong> A compassionate and resilient community where every child is protected, every young person is empowered, and every vulnerable individual has access to support and opportunity.</p>
       <p><strong style="color:#fff">Our Mission:</strong> To transform lives by delivering humanitarian assistance, strengthening child protection systems, promoting mental health and psychosocial well-being, and empowering youth to build sustainable and independent futures.</p>
     </div>
@@ -126,12 +132,12 @@
       <h2>Moments From Our Work.</h2>
     </div>
     <div class="gallery-grid">
-      <img class="g-tall" src="assets/images/care-initiative-image-1.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80'" alt="">
-      <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=500&q=80" alt="">
-      <img src="https://images.unsplash.com/photo-1497375638960-ca368c7231e4?w=500&q=80" alt="">
-      <img class="g-tall" src="assets/images/care-initiative-image-2.jpeg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=500&q=80'" alt="">
-      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&q=80" alt="">
-      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80" alt="">
+      <img class="g-tall" src="assets/images/care-community-impact.jpg" alt="">
+      <img src="assets/images/community-outreach.jpg" alt="">
+      <img src="assets/images/environmental-action.jpg" alt="">
+      <img class="g-tall" src="assets/images/youth-empowerment.jpg" alt="">
+      <img src="assets/images/school-community-support.jpg" alt="">
+      <img src="assets/images/care-community-impact.jpg" alt="">
     </div>
   </div>
 </section>
