@@ -12,94 +12,6 @@
   padding: 0 24px;
 }
 
-.story-page .topbar {
-  background: var(--story-navy);
-  color: rgba(255,255,255,.82);
-  padding: 10px 0;
-  font-size: 13px;
-}
-
-.story-page .topbar-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.story-page .topbar-left i,
-.story-page .logo i {
-  color: var(--story-teal);
-}
-
-.story-page .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 200;
-  padding: 18px 0;
-  background: #fff;
-  box-shadow: 0 2px 12px rgba(0,0,0,.06);
-}
-
-.story-page .header-inner {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.story-page .logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--story-navy);
-  font-family: 'Poppins', sans-serif;
-  font-size: 22px;
-  font-weight: 800;
-}
-
-.story-page .logo i {
-  font-size: 26px;
-}
-
-.story-page .main-nav ul {
-  display: flex;
-  gap: 30px;
-}
-
-.story-page .main-nav a {
-  position: relative;
-  padding-bottom: 4px;
-  color: var(--black);
-  font-family: 'Poppins', sans-serif;
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.story-page .main-nav a::after {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 2px;
-  background: var(--story-teal);
-  content: '';
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform .25s ease;
-}
-
-.story-page .main-nav a:hover::after,
-.story-page .main-nav a.active::after {
-  transform: scaleX(1);
-}
-
-.story-page .main-nav a:hover,
-.story-page .main-nav a.active {
-  color: var(--story-teal);
-}
-
 .story-page .btn {
   display: inline-flex;
   align-items: center;
@@ -122,15 +34,6 @@
 .story-page .btn-orange:hover {
   background: #1b2b47;
   transform: translateY(-2px);
-}
-
-.story-page .mobile-toggle {
-  display: none;
-  font-size: 24px;
-  color: var(--story-navy);
-  background: none;
-  border: 0;
-  cursor: pointer;
 }
 
 .story-article {
@@ -360,26 +263,6 @@
 }
 
 @media (max-width: 760px) {
-  .story-page .header-inner {
-    gap: 12px;
-  }
-
-  .story-page .main-nav {
-    display: none;
-  }
-
-  .story-page .mobile-toggle {
-    display: block;
-  }
-
-  .story-page .main-nav.nav-open {
-    display: flex;
-  }
-
-  .story-page .header-inner > .btn {
-    display: none;
-  }
-
   .story-article {
     padding-bottom: 68px;
   }
