@@ -12,29 +12,33 @@
   <link rel="stylesheet" href="assets/css/animations.css" />
 
 <link rel="stylesheet" href="assets/css/pages/programs.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container topbar-inner">
-    <div class="topbar-left">
-      <span><i class="fas fa-phone"></i> +254 746 571 236</span>
-      <span><i class="fas fa-envelope"></i> careinitiative13@gmail.com</span>
+<div class="care-topbar">
+  <div class="care-container care-topbar-inner">
+    <div class="care-topbar-left">
+      <span><i class="fas fa-phone"></i>+254 746 571 236</span>
+      <span><i class="fas fa-envelope"></i>careinitiative13@gmail.com</span>
     </div>
-    <div class="topbar-right">
-      <a href="#"><i class="fab fa-facebook-f"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-tiktok"></i></a>
-      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    <div class="care-topbar-right">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 </div>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo"><i class="fas fa-hand-holding-heart"></i> CARE Initiative</a>
-    <nav class="main-nav">
+<header class="care-header site-header">
+  <div class="care-container care-header-inner">
+    <a href="index.html" class="care-logo">
+      <div class="care-logo-icon"><i class="fas fa-hand-holding-heart"></i></div>
+      <div class="care-logo-text">CARE Initiative<small>Changing Lives · Restoring Hope · We Care</small></div>
+    </a>
+    <nav class="care-nav main-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -43,8 +47,10 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <a href="get-involved.html" class="btn btn-orange">Donate Now</a>
-    <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+    <a href="get-involved.html" class="care-btn care-btn-primary"><i class="fas fa-heart"></i> Donate Now</a>
+    <button class="care-mobile-toggle mobile-toggle" type="button" aria-label="Toggle menu">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
   </div>
 </header>
 
@@ -60,7 +66,7 @@
 
   <div class="prog-block">
     <div class="prog-img">
-      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80" alt="Humanitarian assistance">
+      <img src="assets/images/care-community-impact.jpg" alt="Humanitarian assistance">
       <span class="tag">Program 01</span>
     </div>
     <div class="prog-text">
@@ -78,7 +84,7 @@
 
   <div class="prog-block prog-green">
     <div class="prog-img">
-      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80" alt="Child protection">
+      <img src="assets/images/school-community-support.jpg" alt="Child protection">
       <span class="tag">Program 02</span>
     </div>
     <div class="prog-text">
@@ -96,7 +102,7 @@
 
   <div class="prog-block">
     <div class="prog-img">
-      <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=800&q=80" alt="Mental health support">
+      <img src="assets/images/community-outreach.jpg" alt="Mental health support">
       <span class="tag">Program 03</span>
     </div>
     <div class="prog-text">
@@ -114,7 +120,7 @@
 
   <div class="prog-block prog-green">
     <div class="prog-img">
-      <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=800&q=80" alt="Youth empowerment">
+      <img src="assets/images/youth-empowerment.jpg" alt="Youth empowerment">
       <span class="tag">Program 04</span>
     </div>
     <div class="prog-text">
@@ -132,7 +138,7 @@
 
   <div class="prog-block">
     <div class="prog-img">
-      <img src="https://images.unsplash.com/photo-1497375638960-ca368c7231e4?w=800&q=80" alt="Environmental protection">
+      <img src="assets/images/environmental-action.jpg" alt="Environmental protection">
       <span class="tag">Program 05</span>
     </div>
     <div class="prog-text">
@@ -159,7 +165,7 @@
       <a href="get-involved.html" class="btn btn-orange">Get Involved</a>
     </div>
     <div class="campaign-image">
-      <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800&q=80" alt="Youth football tournament">
+      <img src="assets/images/youth-football-tournament.jpg" alt="Youth football tournament">
     </div>
   </div>
 </section>
