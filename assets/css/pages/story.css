@@ -1,7 +1,4 @@
 .story-page {
-  --story-navy: #263b61;
-  --story-teal: #319da5;
-  --story-gold: #dca456;
   background: #fff;
 }
 
@@ -27,12 +24,13 @@
 }
 
 .story-page .btn-orange {
-  background: var(--story-navy);
-  color: #fff;
+  background: var(--brand-gold);
+  color: var(--brand-navy);
 }
 
 .story-page .btn-orange:hover {
-  background: #1b2b47;
+  background: var(--brand-navy-deep);
+  color: #fff;
   transform: translateY(-2px);
 }
 
@@ -51,12 +49,12 @@
 }
 
 .story-breadcrumb a:hover {
-  color: var(--story-teal);
+  color: var(--brand-teal-deep);
 }
 
 .story-breadcrumb i {
   font-size: 10px;
-  color: var(--story-gold);
+  color: var(--brand-gold);
 }
 
 .story-heading {
@@ -67,7 +65,7 @@
 
 .story-eyebrow {
   display: inline-block;
-  color: var(--story-teal);
+  color: var(--brand-teal-deep);
   font-family: 'Poppins', sans-serif;
   font-size: 12px;
   font-weight: 700;
@@ -78,7 +76,7 @@
 
 .story-heading h1 {
   margin: 14px 0 18px;
-  color: var(--story-navy);
+  color: var(--brand-navy);
   font-family: 'Playfair Display', serif;
   font-size: clamp(38px, 6vw, 66px);
   font-weight: 800;
@@ -126,7 +124,7 @@
 }
 
 .story-content .story-lead {
-  color: var(--story-navy);
+  color: var(--brand-navy);
   font-family: 'Playfair Display', serif;
   font-size: clamp(22px, 3vw, 28px);
   line-height: 1.55;
@@ -147,15 +145,15 @@
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: rgba(49,157,165,.12);
-  color: var(--story-teal);
+  background: rgba(32,165,138,.12);
+  color: var(--brand-teal-deep);
   font-family: 'Poppins', sans-serif;
   font-size: 13px;
   font-weight: 700;
 }
 
 .story-section h2 {
-  color: var(--story-navy);
+  color: var(--brand-navy);
   font-size: clamp(23px, 3vw, 30px);
   margin: 3px 0 14px;
 }
@@ -166,20 +164,20 @@
   gap: 18px;
   margin: 48px 0;
   padding: 24px 28px;
-  border-left: 4px solid var(--story-gold);
+  border-left: 4px solid var(--brand-gold);
   border-radius: 0 12px 12px 0;
   background: #f7f8f6;
 }
 
 .story-takeaway > i {
   flex: 0 0 auto;
-  color: var(--story-teal);
+  color: var(--brand-teal-deep);
   font-size: 25px;
 }
 
 .story-takeaway p {
   margin: 0;
-  color: var(--story-navy);
+  color: var(--brand-navy);
   font-family: 'Playfair Display', serif;
   font-size: 20px;
   line-height: 1.5;
@@ -190,8 +188,8 @@
 }
 
 .story-section-next .story-section-number {
-  background: rgba(220,164,86,.18);
-  color: #a76e24;
+  background: rgba(255,135,0,.18);
+  color: var(--brand-gold-deep);
 }
 
 .story-cta {
@@ -206,7 +204,7 @@
 }
 
 .story-cta h2 {
-  color: var(--story-navy);
+  color: var(--brand-navy);
   font-size: clamp(22px, 3vw, 30px);
   margin: 8px 0;
 }
@@ -220,16 +218,16 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: var(--story-navy);
+  background: var(--brand-navy);
 }
 
 .story-cta .btn:hover {
-  background: #1b2b47;
+  background: var(--brand-navy-deep);
 }
 
 .story-footer {
   padding: 28px 0;
-  background: var(--story-navy);
+  background: var(--brand-navy-deep);
   color: rgba(255,255,255,.78);
 }
 
@@ -259,7 +257,7 @@
 
 .story-footer-inner > a:last-child i {
   margin-left: 5px;
-  color: var(--story-gold);
+  color: var(--brand-gold);
 }
 
 @media (max-width: 760px) {
