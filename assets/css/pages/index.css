@@ -1,7 +1,7 @@
 
     /* ── RESET ── */
     .care-wrap * { box-sizing: border-box; margin: 0; padding: 0; }
-    .care-wrap { font-family: 'Open Sans', sans-serif; color: #363636; line-height: 1.6; font-size: 16px; overflow-x: hidden; }
+    .care-wrap { font-family: 'Open Sans', sans-serif; color: #363636; line-height: 1.6; font-size: 16px; overflow-x: clip; }
     .care-wrap h1,.care-wrap h2,.care-wrap h3,.care-wrap h4 { font-family: 'Poppins', sans-serif; color: #363636; line-height: 1.25; font-weight: 700; }
     .care-wrap a { text-decoration: none; color: inherit; }
     .care-wrap img { max-width: 100%; display: block; }
