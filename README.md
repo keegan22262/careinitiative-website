@@ -27,6 +27,7 @@ careinitiative-website/
     ├── images/
     ├── css/
     │   ├── global.css
+    │   ├── navbar.css
     │   ├── animations.css
     │   └── pages/
     │       ├── about.css
