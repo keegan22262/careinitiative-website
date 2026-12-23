@@ -173,6 +173,10 @@
 }
 
 @media (max-width: 768px) {
+  .care-header {
+    background: var(--brand-navy-deep);
+  }
+
   .care-nav {
     display: none;
   }
@@ -182,23 +186,30 @@
     inset: 0;
     z-index: 101;
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: center;
     overflow-y: auto;
-    padding: 100px 24px 40px;
-    background: #fff;
+    padding: 100px clamp(32px, 8vw, 80px) 40px 24px;
+    background: var(--brand-navy-deep);
   }
 
   .care-nav.nav-open ul {
     flex-direction: column;
-    align-items: center;
+    align-items: flex-end;
     gap: 18px;
   }
 
   .care-nav.nav-open a:not(.care-btn) {
     padding: 10px 0;
     border: 0;
+    color: #fff;
     font-size: clamp(20px, 4.5vw, 26px);
+    text-align: right;
+  }
+
+  .care-nav.nav-open a:not(.care-btn):hover,
+  .care-nav.nav-open a:not(.care-btn).active {
+    color: var(--brand-gold);
   }
 
   .care-nav-donate {
@@ -208,8 +219,13 @@
   .care-nav.nav-open .care-nav-donate a {
     margin-top: 8px;
     padding: 14px 28px;
-    color: #fff;
+    background: var(--brand-gold);
+    color: var(--brand-navy-deep);
     font-size: 15px;
+  }
+
+  .care-nav.nav-open .care-nav-donate a i {
+    color: var(--brand-navy-deep);
   }
 
   .care-logo,
@@ -220,6 +236,13 @@
 
   .care-mobile-toggle {
     display: block;
+    color: #fff;
+  }
+
+  .care-logo {
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: #fff;
   }
 
   .care-header-inner > .care-btn {
