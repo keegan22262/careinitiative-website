@@ -10,23 +10,40 @@ document.addEventListener('DOMContentLoaded', function () {
   const mobileNav    = document.querySelector('.main-nav');
 
   if (mobileToggle && mobileNav) {
-    mobileToggle.addEventListener('click', function () {
-      mobileNav.classList.toggle('nav-open');
-      const icon = mobileToggle.querySelector('i');
+    const icon = mobileToggle.querySelector('i');
+
+    const setMobileNavOpen = (isOpen) => {
+      mobileNav.classList.toggle('nav-open', isOpen);
+      document.body.classList.toggle('nav-open', isOpen);
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
+      mobileToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+
       if (icon) {
-        icon.classList.toggle('fa-bars');
-        icon.classList.toggle('fa-times');
+        icon.classList.toggle('fa-bars', !isOpen);
+        icon.classList.toggle('fa-times', isOpen);
+      }
+
+      if (isOpen) {
+        mobileNav.querySelector('a')?.focus();
+      } else {
+        mobileToggle.focus();
+      }
+    };
+
+    mobileToggle.addEventListener('click', function () {
+      setMobileNavOpen(!mobileNav.classList.contains('nav-open'));
+    });
+
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => setMobileNavOpen(false));
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && mobileNav.classList.contains('nav-open')) {
+        setMobileNavOpen(false);
       }
     });
   }
-
-  // ── CLOSE MENU ON LINK CLICK ────────────────────────────
-  const navLinks = document.querySelectorAll('.main-nav a');
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      if (mobileNav) mobileNav.classList.remove('nav-open');
-    });
-  });
 
   // ── STICKY HEADER SHADOW ────────────────────────────────
   const header = document.querySelector('.site-header');
@@ -42,7 +59,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ── ACTIVE NAV LINK ─────────────────────────────────────
   const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.main-nav a').forEach(link => {
+  document.querySelectorAll('.main-nav > ul > li:not(.care-nav-donate) a').forEach(link => {
     const linkPage = link.getAttribute('href');
     if (linkPage === currentPage ||
        (currentPage === '' && linkPage === 'index.html')) {
