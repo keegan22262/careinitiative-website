@@ -173,7 +173,7 @@
 }
 
 @media (max-width: 768px) {
-  .care-header {
+  body.nav-open .care-header {
     background: var(--brand-navy-deep);
   }
 
@@ -236,13 +236,15 @@
 
   .care-mobile-toggle {
     display: block;
+    color: var(--brand-navy);
+  }
+
+  body.nav-open .care-mobile-toggle {
     color: #fff;
   }
 
-  .care-logo {
-    padding: 4px 8px;
-    border-radius: 6px;
-    background: #fff;
+  body.nav-open .care-logo-image {
+    width: clamp(220px, 58vw, 280px);
   }
 
   .care-header-inner > .care-btn {
