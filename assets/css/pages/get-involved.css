@@ -51,7 +51,11 @@ img {
   font-family: "Poppins", sans-serif;
   font-weight: 700;
   font-size: 15px;
-  transition: all 0.25s ease;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
   cursor: pointer;
   border: none;
 }
@@ -86,11 +90,27 @@ img {
   color: var(--black);
 }
 .btn-white:hover {
-  background: var(--cream);
+  background: var(--brand-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 .btn-outline {
   background: transparent;
   border: 2px solid currentColor;
+}
+.btn-outline:hover {
+  background: var(--brand-teal-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+.btn:focus-visible,
+.tile-btn:focus-visible {
+  outline: 3px solid var(--brand-gold);
+  outline-offset: 4px;
+}
+.btn:active,
+.tile-btn:active {
+  transform: translateY(0) scale(0.98);
 }
 
 /* ══ KINETIC HERO ══ */
@@ -369,13 +389,19 @@ img {
   font-family: "Poppins", sans-serif;
   font-weight: 700;
   font-size: 13px;
-  transition: background 0.25s;
+  transition:
+    background 0.25s,
+    box-shadow 0.25s,
+    transform 0.25s;
   position: relative;
   z-index: 1;
   letter-spacing: 0.5px;
 }
 .way-tile .tile-btn:hover {
-  background: rgba(255, 255, 255, 0.25);
+  background: var(--brand-gold);
+  color: var(--brand-navy);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
 }
 .way-tile .tile-btn i {
   transition: transform 0.2s;
