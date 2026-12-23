@@ -44,7 +44,11 @@ img {
   font-family: "Poppins", sans-serif;
   font-weight: 700;
   font-size: 15px;
-  transition: all 0.25s ease;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
   cursor: pointer;
   border: none;
 }
@@ -62,9 +66,26 @@ img {
   background: #fff;
   color: var(--black);
 }
+.btn-white:hover {
+  background: var(--brand-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(23, 58, 86, 0.3);
+}
 .btn-outline {
   background: transparent;
   border: 2px solid currentColor;
+}
+.btn-outline:hover {
+  background: var(--brand-teal-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+.btn:focus-visible {
+  outline: 3px solid var(--brand-gold);
+  outline-offset: 4px;
+}
+.btn:active {
+  transform: translateY(0) scale(0.98);
 }
 
 /* HERO */
