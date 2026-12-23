@@ -200,7 +200,7 @@
   }
 
   .care-nav.nav-open a:not(.care-btn) {
-    padding: 10px 0;
+    padding: 12px 12px 12px 0;
     border: 0;
     color: #fff;
     font-size: clamp(20px, 4.5vw, 26px);
