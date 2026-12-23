@@ -698,43 +698,7 @@
   margin-top: 4px;
 }
 .care-footer-logo-wrap {
-  display: flex;
-  align-items: center;
-  gap: 12px;
   margin-bottom: 18px;
-}
-.care-footer-logo-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background: linear-gradient(
-    135deg,
-    var(--brand-teal-deep),
-    var(--brand-navy)
-  );
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-.care-footer-logo-icon i {
-  color: var(--brand-gold);
-  font-size: 20px;
-}
-.care-footer-logo-text {
-  font-family: "Poppins", sans-serif;
-  font-weight: 800;
-  font-size: 18px;
-  color: #fff;
-  line-height: 1.1;
-}
-.care-footer-logo-text small {
-  display: block;
-  font-size: 9px;
-  font-weight: 500;
-  color: #555;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
 }
 .care-footer-social {
   margin-top: 20px;

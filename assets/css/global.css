@@ -40,6 +40,13 @@ img {
   max-width: 100%;
   display: block;
 }
+
+.footer-brand-image {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
+
 a {
   text-decoration: none;
   color: inherit;
