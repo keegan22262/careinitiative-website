@@ -80,13 +80,22 @@
               class="care-logo-image"
             />
           </a>
-          <nav class="care-nav main-nav">
+          <nav
+            class="care-nav main-nav"
+            id="main-navigation"
+            aria-label="Main navigation"
+          >
             <ul>
               <li><a href="index.html" class="active">Home</a></li>
               <li><a href="about.html">About</a></li>
               <li><a href="programs.html">Programs</a></li>
               <li><a href="get-involved.html">Get Involved</a></li>
               <li><a href="contact.html">Contact</a></li>
+              <li class="care-nav-donate">
+                <a href="get-involved.html" class="care-btn care-btn-primary">
+                  <i class="fas fa-heart" aria-hidden="true"></i> Donate Now
+                </a>
+              </li>
             </ul>
           </nav>
           <a href="get-involved.html" class="care-btn care-btn-primary">
@@ -94,9 +103,12 @@
           </a>
           <button
             class="care-mobile-toggle mobile-toggle"
-            aria-label="Toggle menu"
+            type="button"
+            aria-label="Open menu"
+            aria-controls="main-navigation"
+            aria-expanded="false"
           >
-            <i class="fas fa-bars"></i>
+            <i class="fas fa-bars" aria-hidden="true"></i>
           </button>
         </div>
       </header>
