@@ -11,12 +11,22 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (mobileToggle && mobileNav) {
     const icon = mobileToggle.querySelector('i');
+    const logo = document.querySelector('.care-logo-image');
+    const standardLogoSrc = logo?.getAttribute('src');
+    const expandedLogoSrc = standardLogoSrc?.replace(
+      /care-logo\.svg$/,
+      'care-footer-logo.png'
+    );
 
     const setMobileNavOpen = (isOpen) => {
       mobileNav.classList.toggle('nav-open', isOpen);
       document.body.classList.toggle('nav-open', isOpen);
       mobileToggle.setAttribute('aria-expanded', String(isOpen));
       mobileToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+
+      if (logo && standardLogoSrc && expandedLogoSrc) {
+        logo.src = isOpen ? expandedLogoSrc : standardLogoSrc;
+      }
 
       if (icon) {
         icon.classList.toggle('fa-bars', !isOpen);
