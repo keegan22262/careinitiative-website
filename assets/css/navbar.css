@@ -66,44 +66,12 @@
 .care-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
 }
 
-.care-logo-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  background: linear-gradient(
-    135deg,
-    var(--brand-teal),
-    var(--brand-teal-deep)
-  );
-  box-shadow: 0 4px 14px rgba(32, 165, 138, 0.3);
-}
-
-.care-logo-icon i {
-  color: var(--brand-gold);
-  font-size: 22px;
-}
-
-.care-logo-text {
-  color: var(--brand-navy);
-  font-family: "Poppins", sans-serif;
-  font-size: 20px;
-  font-weight: 800;
-  line-height: 1.1;
-}
-
-.care-logo-text small {
+.care-logo-image {
   display: block;
-  color: var(--grey);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 1px;
-  text-transform: uppercase;
+  width: clamp(140px, 16vw, 175px);
+  height: auto;
 }
 
 .care-nav ul {
@@ -195,14 +163,6 @@
     display: none;
   }
 
-  .care-logo-text small {
-    display: none;
-  }
-
-  .care-logo-text {
-    white-space: nowrap;
-  }
-
   .care-mobile-toggle {
     display: block;
   }
@@ -227,20 +187,6 @@
 @media (max-width: 480px) {
   .care-header-inner {
     gap: 8px;
-  }
-
-  .care-logo {
-    gap: 8px;
-  }
-
-  .care-logo-icon {
-    width: 42px;
-    height: 42px;
-    flex: 0 0 42px;
-  }
-
-  .care-logo-text {
-    font-size: 16px;
   }
 
   .care-header-inner > .care-btn {
