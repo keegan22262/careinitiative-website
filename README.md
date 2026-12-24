@@ -51,3 +51,22 @@ Then open http://localhost:8080
 
 ## Deploy
 Pushed to GitHub → auto-deployed via Vercel → connected to careinitiative.ngo via Cloudflare DNS.
+
+## Contact form email setup
+The contact form sends submissions through the Vercel serverless endpoint at
+`api/contact.js` using Resend. Before it can deliver live email:
+
+1. Add and verify `careinitiative.ngo` in Resend. Add the DNS records Resend
+   provides to the domain's Cloudflare DNS settings.
+2. Create a Resend API key.
+3. In the Vercel project settings, add these environment variables for the
+   environments where the form should work:
+   - `RESEND_API_KEY` — the Resend API key.
+   - `CARE_EMAIL_FROM` — a sender address on the verified domain, such as
+     `CARE Initiative <website@careinitiative.ngo>`.
+   - `CARE_CONTACT_EMAIL` — the destination inbox, currently
+     `careinitiative13@gmail.com`.
+4. Redeploy the site after setting the variables.
+
+For local testing, add the same variables to `.env.local` and run `vercel dev`
+so the `/api/contact` endpoint is available. Do not commit API keys.
