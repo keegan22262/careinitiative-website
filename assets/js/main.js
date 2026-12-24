@@ -96,4 +96,71 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.style.cursor = 'pointer';
   });
 
+  // ── CONTACT FORM ───────────────────────────────────────
+  const contactForm = document.querySelector('.ct-form');
+  if (contactForm) {
+    const status = contactForm.querySelector('.ct-form-status');
+    const submitButton = contactForm.querySelector('.ct-submit');
+    const submitLabel = submitButton.querySelector('span');
+    const submitLabelDefault = submitLabel.textContent;
+    const interestButtons = contactForm.querySelectorAll('[data-contact-interest]');
+
+    interestButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const isSelected = button.getAttribute('aria-pressed') === 'true';
+        button.setAttribute('aria-pressed', String(!isSelected));
+        button.classList.toggle('sel', !isSelected);
+      });
+    });
+
+    contactForm.addEventListener('submit', async event => {
+      event.preventDefault();
+      status.hidden = true;
+      status.textContent = '';
+      submitButton.disabled = true;
+      submitLabel.textContent = 'Sending...';
+
+      const payload = Object.fromEntries(new FormData(contactForm).entries());
+      payload.interests = Array.from(interestButtons)
+        .filter(button => button.getAttribute('aria-pressed') === 'true')
+        .map(button => button.dataset.contactInterest);
+
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        let result;
+        try {
+          result = await response.json();
+        } catch {
+          throw new Error('The email service returned an unexpected response. Please email careinitiative13@gmail.com.');
+        }
+
+        if (!response.ok) {
+          throw new Error(result.error || 'Your message could not be sent. Please try again.');
+        }
+
+        contactForm.reset();
+        interestButtons.forEach(button => {
+          const isSelected = button.dataset.defaultSelected === 'true';
+          button.setAttribute('aria-pressed', String(isSelected));
+          button.classList.toggle('sel', isSelected);
+        });
+        status.dataset.state = 'success';
+        status.textContent = result.message;
+      } catch (error) {
+        status.dataset.state = 'error';
+        status.textContent = error instanceof TypeError
+          ? 'Unable to reach the email service. Please try again or email careinitiative13@gmail.com.'
+          : error.message;
+      } finally {
+        status.hidden = false;
+        submitButton.disabled = false;
+        submitLabel.textContent = submitLabelDefault;
+      }
+    });
+  }
+
 });
