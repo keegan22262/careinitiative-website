@@ -19,6 +19,8 @@ careinitiative-website/
 ├── programs.html
 ├── get-involved.html
 ├── contact.html
+├── api/
+│   └── contact.js
 ├── stories/
 │   ├── community-action-migori.html
 │   ├── mental-health-matters.html
@@ -48,6 +50,9 @@ cd careinitiative-website
 python3 -m http.server 8080
 ```
 Then open http://localhost:8080
+
+This static preview does not run the contact form API. Use `vercel dev` with
+the Resend environment variables below to test email submissions locally.
 
 ## Deploy
 Pushed to GitHub → auto-deployed via Vercel → connected to careinitiative.ngo via Cloudflare DNS.
