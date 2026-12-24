@@ -752,6 +752,12 @@ img {
     box-shadow 0.25s;
   color: #fff;
 }
+button.social-share-btn {
+  width: 100%;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
 .social-share-btn:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
@@ -762,8 +768,8 @@ img {
 .social-fb {
   background: #0b64c0;
 }
-.social-tw {
-  background: #0a6eaa;
+.social-x {
+  background: #000;
 }
 .social-ig {
   background: linear-gradient(135deg, #682c91, #a61e4d, #a44717);
@@ -776,6 +782,11 @@ img {
 }
 .social-li {
   background: #0a66c2;
+}
+.social-share-status {
+  margin-top: 12px;
+  color: var(--grey);
+  font-size: 14px;
 }
 .spread-image {
   position: relative;
