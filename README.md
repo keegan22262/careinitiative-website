@@ -73,5 +73,7 @@ The contact form sends submissions through the Vercel serverless endpoint at
      `careinitiative13@gmail.com`.
 4. Redeploy the site after setting the variables.
 
-For local testing, add the same variables to `.env.local` and run `vercel dev`
-so the `/api/contact` endpoint is available. Do not commit API keys.
+For local testing, copy `.env.example` to `.env`, replace the Resend API key
+placeholder, and run `vercel dev` so the `/api/contact` endpoint is available.
+The sender domain must be verified in Resend for delivery. `.env` is ignored by
+Git; do not commit API keys.
