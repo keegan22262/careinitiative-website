@@ -36,6 +36,23 @@ module.exports = async function handler(request, response) {
     return response.status(405).json({ error: 'Method not allowed.' });
   }
 
+  const origin = request.headers.origin;
+  const requestHost = request.headers['x-forwarded-host'] || request.headers.host;
+  if (request.headers['sec-fetch-site'] === 'cross-site') {
+    return response.status(403).json({ error: 'Request origin is not allowed.' });
+  }
+  if (origin) {
+    let originHost;
+    try {
+      originHost = new URL(origin).host;
+    } catch {
+      return response.status(403).json({ error: 'Request origin is not allowed.' });
+    }
+    if (!requestHost || originHost !== requestHost.toLowerCase()) {
+      return response.status(403).json({ error: 'Request origin is not allowed.' });
+    }
+  }
+
   const {
     RESEND_API_KEY,
     CARE_EMAIL_FROM,
