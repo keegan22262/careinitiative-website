@@ -96,6 +96,39 @@ document.addEventListener('DOMContentLoaded', function () {
     btn.style.cursor = 'pointer';
   });
 
+  // ── SOCIAL SHARING ─────────────────────────────────────
+  const nativeShareButtons = document.querySelectorAll('[data-native-share]');
+  const shareStatus = document.querySelector('.social-share-status');
+  nativeShareButtons.forEach(button => {
+    button.addEventListener('click', async () => {
+      shareStatus.hidden = true;
+      shareStatus.textContent = '';
+
+      const shareData = {
+        title: 'CARE Initiative',
+        text: 'Support CARE Initiative, a youth-led organisation building resilient communities in Migori County, Kenya.',
+        url: 'https://careinitiative.ngo/',
+      };
+
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+          return;
+        }
+
+        await navigator.clipboard.writeText(shareData.url);
+        shareStatus.textContent = `Link copied. Paste it into ${button.dataset.nativeShare} to share: ${shareData.url}`;
+      } catch (error) {
+        if (error.name === 'AbortError') {
+          return;
+        }
+        shareStatus.textContent = `Copy this link to share on ${button.dataset.nativeShare}: ${shareData.url}`;
+      }
+
+      shareStatus.hidden = false;
+    });
+  });
+
   // ── CONTACT FORM ───────────────────────────────────────
   const contactForm = document.querySelector('.ct-form');
   if (contactForm) {
