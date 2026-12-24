@@ -75,5 +75,4 @@ The contact form sends submissions through the Vercel serverless endpoint at
 
 For local testing, copy `.env.example` to `.env`, replace the Resend API key
 placeholder, and run `vercel dev` so the `/api/contact` endpoint is available.
-The sender domain must be verified in Resend for delivery. `.env` is ignored by
-Git; do not commit API keys.
+The sender domain must be verified in Resend for delivery.Do not commit API keys.
