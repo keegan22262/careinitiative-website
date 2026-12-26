@@ -963,7 +963,7 @@
 
 @media (min-width: 993px) {
   .ct-footer-grid {
-    padding-bottom: 40px;
+    padding-bottom: 20px;
   }
 
   .ct-footer-grid > div:not(:first-child) {
