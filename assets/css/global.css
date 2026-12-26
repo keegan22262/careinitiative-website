@@ -47,6 +47,28 @@ img {
   height: auto;
 }
 
+@media (min-width: 993px) {
+  .care-footer .care-footer-grid,
+  .ct-footer .ct-footer-grid {
+    padding-bottom: 20px;
+  }
+
+  .care-footer .care-footer-grid > div:not(:first-child),
+  .ct-footer .ct-footer-grid > div:not(:first-child) {
+    padding-top: 20px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .site-footer .footer-grid {
+    padding-bottom: 20px;
+  }
+
+  .site-footer .footer-grid > div:not(:first-child) {
+    padding-top: 20px;
+  }
+}
+
 a {
   text-decoration: none;
   color: inherit;

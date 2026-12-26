@@ -961,16 +961,6 @@
   color: var(--brand-gold);
 }
 
-@media (min-width: 993px) {
-  .ct-footer-grid {
-    padding-bottom: 20px;
-  }
-
-  .ct-footer-grid > div:not(:first-child) {
-    padding-top: 20px;
-  }
-}
-
 /* RESPONSIVE */
 @media (max-width: 992px) {
   .ct-hero-img {
