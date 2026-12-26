@@ -468,11 +468,20 @@ img {
   cursor: pointer;
   transition: all 0.25s;
   text-align: center;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: #fff;
 }
 .amount-card:hover,
-.amount-card.featured {
+.amount-card.featured,
+.amount-card[aria-pressed="true"] {
   border-color: var(--brand-gold);
   background: rgba(255, 135, 0, 0.05);
+}
+.amount-card:focus-visible {
+  outline: 3px solid var(--brand-teal-deep);
+  outline-offset: 3px;
 }
 .amount-card .ksh {
   font-family: "Poppins", sans-serif;
@@ -562,6 +571,13 @@ img {
 .form-note i {
   color: var(--brand-teal-deep);
   margin-right: 5px;
+}
+.donation-status {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--brand-navy);
 }
 
 /* ══ VOLUNTEER SECTION ══ */
