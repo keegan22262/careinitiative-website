@@ -271,30 +271,50 @@
               how funds are used.
             </p>
             <div class="donate-amounts">
-              <div class="amount-card">
+              <button
+                class="amount-card"
+                type="button"
+                data-donation-amount="500"
+                aria-pressed="false"
+              >
                 <span class="ksh">KES 500</span>
                 <span class="impact"
                   >Provides a week of meals for one child</span
                 >
-              </div>
-              <div class="amount-card featured">
+              </button>
+              <button
+                class="amount-card"
+                type="button"
+                data-donation-amount="2000"
+                aria-pressed="false"
+              >
                 <span class="ksh">KES 2,000</span>
                 <span class="impact"
                   >Covers school supplies for one student</span
                 >
-              </div>
-              <div class="amount-card">
+              </button>
+              <button
+                class="amount-card"
+                type="button"
+                data-donation-amount="5000"
+                aria-pressed="false"
+              >
                 <span class="ksh">KES 5,000</span>
                 <span class="impact"
                   >Funds a mental health session for 10 youth</span
                 >
-              </div>
-              <div class="amount-card">
+              </button>
+              <button
+                class="amount-card"
+                type="button"
+                data-donation-custom
+                aria-pressed="false"
+              >
                 <span class="ksh">Custom</span>
                 <span class="impact"
                   >Give what you can — all amounts matter</span
                 >
-              </div>
+              </button>
             </div>
             <p style="font-size: 14px; color: var(--grey)">
               <i
@@ -305,16 +325,30 @@
             </p>
           </div>
 
-          <div class="donate-form">
+          <form class="donate-form" id="donation-form">
             <h3>Complete Your Donation</h3>
             <div class="form-row">
               <div class="form-group">
                 <label for="fname">First Name</label>
-                <input type="text" id="fname" placeholder="Your first name" />
+                <input
+                  type="text"
+                  id="fname"
+                  name="firstName"
+                  placeholder="Your first name"
+                  maxlength="60"
+                  autocomplete="given-name"
+                />
               </div>
               <div class="form-group">
                 <label for="lname">Last Name</label>
-                <input type="text" id="lname" placeholder="Your last name" />
+                <input
+                  type="text"
+                  id="lname"
+                  name="lastName"
+                  placeholder="Your last name"
+                  maxlength="60"
+                  autocomplete="family-name"
+                />
               </div>
             </div>
             <div class="form-group">
@@ -322,44 +356,54 @@
               <input
                 type="email"
                 id="demail"
+                name="email"
                 placeholder="yourname@email.com"
+                maxlength="254"
+                autocomplete="email"
+                required
               />
             </div>
             <div class="form-group">
-              <label for="phone">Phone / M-PESA Number</label>
-              <input type="tel" id="phone" placeholder="+254 7XX XXX XXX" />
-            </div>
-            <div class="form-group">
               <label for="amount">Donation Amount (KES)</label>
-              <input type="number" id="amount" placeholder="e.g. 2000" />
+              <input
+                type="number"
+                id="amount"
+                name="amount"
+                placeholder="e.g. 2000"
+                min="1"
+                step="1"
+                inputmode="numeric"
+                required
+              />
             </div>
             <div class="form-group">
               <label for="cause">Designate to Program (Optional)</label>
-              <select id="cause">
+              <select id="cause" name="cause">
                 <option value="">Where it's needed most</option>
-                <option>Humanitarian Assistance</option>
-                <option>Child Protection &amp; Orphan Support</option>
-                <option>Mental Health &amp; Psychosocial Support</option>
-                <option>Youth Empowerment</option>
-                <option>Environmental Protection</option>
+                <option value="Humanitarian Assistance">Humanitarian Assistance</option>
+                <option value="Child Protection &amp; Orphan Support">Child Protection &amp; Orphan Support</option>
+                <option value="Mental Health &amp; Psychosocial Support">Mental Health &amp; Psychosocial Support</option>
+                <option value="Youth Empowerment">Youth Empowerment</option>
+                <option value="Environmental Protection">Environmental Protection</option>
               </select>
             </div>
-            <div class="form-group">
-              <label for="message">Message (Optional)</label>
-              <textarea
-                id="message"
-                placeholder="A note to our team..."
-              ></textarea>
-            </div>
-            <button class="form-submit" type="button">
-              <i class="fas fa-heart" style="margin-right: 8px"></i> Submit
-              Donation
+            <button class="form-submit" type="submit">
+              <i class="fas fa-heart" style="margin-right: 8px"></i>
+              <span>Continue to secure checkout</span>
             </button>
-            <p class="form-note">
-              <i class="fas fa-lock"></i> Your information is secure. M-PESA:
-              +254 746 571 236 | +254 796 283 159
+            <p class="form-note" id="donation-note">
+              <i class="fas fa-lock"></i> Secure checkout by Paystack. Choose
+              M-PESA or card at checkout.
             </p>
-          </div>
+            <p
+              class="donation-status"
+              id="donation-status"
+              role="status"
+              aria-live="polite"
+              tabindex="-1"
+              hidden
+            ></p>
+          </form>
         </div>
       </div>
     </section>
@@ -608,5 +652,6 @@
     </footer>
 
     <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/donate.js" defer></script>
   </body>
 </html>
