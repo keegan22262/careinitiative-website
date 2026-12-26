@@ -42,7 +42,7 @@ careinitiative-website/
         └── main.js
 ```
 
-All site photos are stored locally in `assets/images/` as JPEGs. They were originally sourced from Unsplash. Google Fonts, Font Awesome, and Google Maps are still loaded externally.
+Raster images are served as WebP files from `assets/images/`; the original JPEG and PNG files are retained there. The social-sharing preview remains PNG for compatibility. Google Fonts, Font Awesome, and Google Maps are still loaded externally.
 
 ## Local preview
 ```bash

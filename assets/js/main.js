@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const standardLogoSrc = logo?.getAttribute('src');
     const expandedLogoSrc = standardLogoSrc?.replace(
       /care-logo\.svg$/,
-      'care-footer-logo.png'
+      'care-footer-logo.webp'
     );
 
     const setMobileNavOpen = (isOpen) => {
