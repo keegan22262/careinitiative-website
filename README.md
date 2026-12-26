@@ -75,4 +75,27 @@ The contact form sends submissions through the Vercel serverless endpoint at
 
 For local testing, copy `.env.example` to `.env`, replace the Resend API key
 placeholder, and run `vercel dev` so the `/api/contact` endpoint is available.
-The sender domain must be verified in Resend for delivery.Do not commit API keys.
+The sender domain must be verified in Resend for delivery. Never commit API keys.
+
+## Online donations
+Donations use Paystack's hosted checkout for M-PESA and card payments. To enable
+live donations:
+
+1. Create and activate a Paystack account for CARE Initiative in Kenya, and
+   confirm the organisation is eligible and that M-PESA and card channels are
+   enabled for the account.
+2. Add `PAYSTACK_SECRET_KEY` in Vercel, using the test key for preview/testing
+   and the live key only after completing a successful test donation.
+3. Set `CARE_SITE_URL` to the canonical site origin, `https://careinitiative.ngo`.
+4. Test M-PESA and card checkout and verify the completed transactions in the
+   Paystack dashboard before announcing online donations.
+
+See Paystack's [hosted checkout guide](https://paystack.com/docs/payments/accept-payments/)
+and [transaction verification guide](https://paystack.com/docs/payments/verify-payments/).
+Paystack account, currency, and channel limits apply.
+
+The secret key is used only by the server-side donation endpoints. Donors are
+redirected to Paystack's hosted checkout; this site does not collect card
+details. Set the same variables in `.env` when testing with `vercel dev`.
+Successful donations can be reconciled in the Paystack dashboard; no card or
+payment credentials are stored by this site.
