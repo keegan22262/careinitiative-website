@@ -48,6 +48,28 @@ document.addEventListener('DOMContentLoaded', function () {
     status.hidden = !message;
   };
 
+  const readApiResponse = async (response, fallbackMessage) => {
+    const contentType = response.headers.get('content-type') || '';
+    if (!contentType.includes('application/json')) {
+      throw new Error(
+        `The donation API returned HTTP ${response.status} instead of JSON. Use Vercel's local development server or deploy the latest changes.`
+      );
+    }
+
+    let result;
+    try {
+      result = await response.json();
+    } catch {
+      throw new Error('The donation API returned an invalid response. Please try again later.');
+    }
+
+    if (!response.ok) {
+      throw new Error(result?.error || fallbackMessage);
+    }
+
+    return result;
+  };
+
   const callback = new URLSearchParams(window.location.search);
   if (callback.get('donation') === 'callback') {
     const reference = callback.get('reference');
@@ -59,13 +81,9 @@ document.addEventListener('DOMContentLoaded', function () {
     setStatus('Confirming your donation securely…');
     status.focus();
     fetch(`/api/donations/verify?reference=${encodeURIComponent(reference)}`)
-      .then(async response => {
-        const result = await response.json();
-        if (!response.ok) {
-          throw new Error(result.error || 'Donation status could not be confirmed.');
-        }
-        return result;
-      })
+      .then(response =>
+        readApiResponse(response, 'Donation status could not be confirmed.')
+      )
       .then(result => {
         if (result.status === 'success') {
           const amount = new Intl.NumberFormat('en-KE').format(result.amount);
@@ -112,11 +130,10 @@ document.addEventListener('DOMContentLoaded', function () {
           cause: formData.get('cause'),
         }),
       });
-      const result = await response.json();
-
-      if (!response.ok) {
-        throw new Error(result.error || 'Secure checkout could not be started.');
-      }
+      const result = await readApiResponse(
+        response,
+        'Secure checkout could not be started.'
+      );
 
       window.location.assign(result.authorizationUrl);
     } catch (error) {
