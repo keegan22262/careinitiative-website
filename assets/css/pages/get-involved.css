@@ -575,7 +575,7 @@ img {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("../../images/community-outreach.jpg") center/cover no-repeat;
+  background: url("../../images/community-outreach.webp") center/cover no-repeat;
   opacity: 0.08;
 }
 .vol-inner {
